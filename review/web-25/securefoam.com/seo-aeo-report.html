@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO + AEO Report: Secure Foam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{background:#fff;scroll-behavior:smooth}
+body{margin:0;display:grid;grid-template-columns:272px minmax(0,1fr);font-family:Inter,system-ui,sans-serif;color:#122024;background:#fff}
+a:focus-visible{outline:2px solid #0E7490;outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:3;background:#fff;padding:10px 14px;border-radius:8px;color:#0B5368}
+.nav{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:28px 16px;background:#F6F4EC;border-right:1px solid #D5DEE0}
+.brand{display:flex;align-items:center;gap:9px;padding:0 12px;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.who{margin:16px 12px 18px;font-size:12px;line-height:1.5;color:#3E4F54}
+.who strong{font-size:13px;color:#122024}
+.nav ul{list-style:none;margin:0;padding:0}
+.toc>li{margin-bottom:6px}
+.nav a{display:block;padding:7px 12px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.3;color:#0E3A42;text-decoration:none}
+.nav ul ul{margin-left:12px;border-left:1px solid #C9D6D9}
+.nav ul ul a{padding:5px 12px;border-radius:0 8px 8px 0;font-size:13px;font-weight:400;color:#3E4F54}
+.nav a:hover{background:#E6ECEA}
+.nav a.in{color:#0B5368}
+.nav a[aria-current]{background:#DDF1F5;color:#0B5368;font-weight:600}
+main{min-width:0}
+.sec,.sec [id]{scroll-margin-top:24px}
+.cover{position:relative;overflow:hidden;background:#0E3A42;color:#F6F4EC;padding:88px 56px 48px;display:flex;flex-direction:column;gap:72px}
+.cover>*{max-width:960px;width:100%;margin-inline:auto}
+.cover-mark{position:absolute;top:-90px;right:-90px;width:400px!important;height:400px;margin:0}
+.body{max-width:1072px;margin:0 auto;padding:56px 56px 0}
+.sec+.sec .body{padding-top:64px}
+.stack{display:flex;flex-direction:column;gap:28px}
+.g{display:grid}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chart{display:block;width:100%;height:auto}
+.tw{overflow-x:auto}
+.foot{max-width:960px;margin:64px auto 0;padding:16px 0 40px;border-top:1px solid #D5DEE0;font-size:12px;color:#3E4F54}
+@media (max-width:1180px){.g2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){
+body{display:block}
+.nav{z-index:2;height:auto;padding:10px 12px;border-right:0;border-bottom:1px solid #D5DEE0}
+.brand,.who,.nav ul ul{display:none}
+.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.toc>li{flex:none;margin:0}
+.nav a.in{background:#DDF1F5}
+.sec,.sec [id]{scroll-margin-top:72px}
+.cover{padding:56px 20px 36px;gap:48px}
+.cover-mark{display:none}
+.body{padding:40px 20px 0}
+.g3,.g4{grid-template-columns:minmax(0,1fr)}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tw .t{min-width:640px}
+.foot{margin:48px 20px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{display:block}.nav,.skip{display:none}h2,h3{break-after:avoid}tr,.g>div{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.foot{max-width:1072px;padding-inline:56px}
+@media (max-width:860px){.foot{padding-inline:0}}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0E7490}
+.col{display:flex;flex-direction:column;gap:8px}
+h1,h2,h3,.big{font-family:Manrope,Inter,sans-serif}
+h2{margin:0;font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.02em;color:#0E3A42}
+h3{margin:0;font-weight:700;font-size:18px;color:#0E3A42}
+p{margin:0;font-size:15px;line-height:1.55;text-wrap:pretty}
+.note{font-size:12px;line-height:1.5;color:#3E4F54}
+.say{font-size:13px;line-height:1.45;color:#3E4F54}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:#F6F4EC;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card .label,.fig .label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3E4F54}
+.row{display:flex;align-items:center;gap:14px;min-height:92px}
+.row>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.row svg{flex:none}
+.delta{font-size:14px;font-weight:600;color:#0B5368}
+.small{font-size:12px;color:#3E4F54}
+.card .big{font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;color:#0E3A42;overflow-wrap:anywhere}
+.card .big.words,.fig .big.words{font-size:20px;line-height:1.2;letter-spacing:0}
+.ring-bg{fill:none;stroke:#D3E3E7;stroke-width:10}
+.ring{fill:none;stroke:#0E7490;stroke-width:10;stroke-linecap:round}
+.ring-text{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:26px;fill:#0E3A42;text-anchor:middle}
+.box{border:1px solid #D5DEE0;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.dots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.dots li{position:relative;padding-left:18px;font-size:14px;line-height:1.5}
+.dots li::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:2px;background:#0E7490}
+.dots.gap li::before{background:#22B8CF}
+.fig{background:#F6F4EC;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.fig .big{font-weight:800;font-size:28px;line-height:1.1;color:#0E3A42}
+.tile{border-radius:12px;padding:14px 16px;display:flex;align-items:baseline;gap:10px;font-size:14px;font-weight:600}
+.tile .big{font-weight:800;font-size:32px;line-height:1}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pass,.allowed,.present,.good{background:#DDF1F5;color:#0B5368}
+.needs-work{background:#FCEBC5;color:#6B4300}
+.critical,.blocked,.missing,.slow{background:#F7D5CF;color:#7E1F14}
+.cited,.high{background:#0E3A42;color:#FFF}
+.named,.medium{background:#BFE6EE;color:#0B4A5C}
+.absent,.no-answer,.not-tested,.not-verified,.low{background:#FFF;color:#3E4F54;box-shadow:inset 0 0 0 1px #9FB0B4}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #D5DEE0;border-radius:10px;font-size:13px;line-height:1.4;color:#122024}
+.t thead th{background:#0E3A42;color:#FFF;font-weight:600;font-size:12px;padding:8px 12px;text-align:left;vertical-align:bottom}
+.t td,.t tbody th{padding:8px 12px;border-bottom:1px solid #E1E8EA;vertical-align:middle;text-align:left}
+.t tbody th{background:#FFF;font-weight:600;overflow-wrap:anywhere}
+.t tbody tr:last-child>*{border-bottom:0}
+.t .n{text-align:right;white-space:nowrap}
+.t .c{text-align:center}
+.meter{display:flex;flex-direction:row;align-items:center;gap:26px;padding:14px 22px}
+.meter>.bars{flex:1;display:flex;flex-direction:column;gap:9px;min-width:0}
+.meter .not-given{flex:none;max-width:200px;display:flex;flex-direction:column;gap:4px}
+.meter .not-given strong{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:18px;line-height:1.2;color:#0E3A42}
+.bar div:first-child{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.track{height:8px;border-radius:4px;background:#D3E3E7;overflow:hidden}
+.track i{display:block;height:8px;background:#0E7490}
+.chart-grid{stroke:#E1E8EA}
+.chart-axis{font:12px Inter,sans-serif;fill:#3E4F54}
+.chart-value{font:600 12px Inter,sans-serif;fill:#0B5368}
+.chart-now{stroke:#0E7490;stroke-width:3}
+.chart-now-dot{fill:#0E7490}
+.chart-prior{stroke:#6B8A91;stroke-width:2.5;stroke-dasharray:6 5}
+.chart-prior-dot{fill:#FFF;stroke:#6B8A91;stroke-width:2}
+.key{display:flex;gap:18px;font-size:12px;font-weight:600;color:#0B5368}
+.key span::before{content:"";display:inline-block;width:18px;border-top:3px solid #0E7490;vertical-align:middle;margin-right:6px}
+.key .prior{color:#4D666C}
+.key .prior::before{border-top:3px dashed #6B8A91}
+.fixes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.fixes li{display:flex;align-items:center;gap:16px;background:#F6F4EC;border-radius:12px;padding:16px 18px}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:#0E3A42;color:#FFF;font:800 16px Manrope,Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.fixes .grow{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13px;line-height:1.45;color:#3E4F54}
+.fixes strong{font-size:15px;font-weight:600;color:#122024}
+.cta{background:#0E3A42;border-radius:16px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#F6F4EC}
+.cta h3{font-size:22px;font-weight:800;color:#F6F4EC}
+.cta p{max-width:520px}
+.cta a{color:#FFF;font-size:16px;font-weight:600}
+@media (max-width:860px){.cta,.meter{flex-direction:column;align-items:flex-start}.meter>.bars{width:100%}.fixes li{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<a class="skip" href="#summary">Skip to the report</a>
+<nav class="nav" aria-label="Report sections">
+<div class="brand"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#0E3A42"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg><span>springwebsites</span></div>
+<p class="who">SEO + AEO Report<br><strong>Secure Foam</strong></p>
+<ul class="toc">
+<li><a href="#top">Overview</a></li>
+<li><a href="#summary">Executive summary</a><ul><li><a href="#working">What is working</a></li><li><a href="#holding-back">What is holding you back</a></li></ul></li>
+<li><a href="#search">Search performance</a><ul><li><a href="#clicks-by-week">Organic clicks by week</a></li><li><a href="#queries">Top search queries</a></li><li><a href="#landing-pages">Top landing pages</a></li><li><a href="#rankings">Where you rank</a></li></ul></li>
+
+<li><a href="#speed">Speed and performance</a></li>
+<li><a href="#technical">Technical and on-page audit</a><ul><li><a href="#checks">Technical checks</a></li><li><a href="#pages">Pages with the most room</a></li></ul></li>
+<li><a href="#ai-visibility">AI visibility (AEO)</a><ul><li><a href="#crawlers">AI crawler access</a></li><li><a href="#checklist">Readiness checklist</a></li><li><a href="#assistants">What AI assistants said</a></li></ul></li>
+
+</ul>
+</nav>
+<main>
+<section class="sec" id="top"><div class="cover">
+<svg class="cover-mark" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#124C57"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg>
+<div style="display:flex;flex-direction:column;gap:22px;position:relative">
+<span class="eyebrow" style="font-size:13px;letter-spacing:.14em;color:#8ED0DE">SEO + AEO visibility report</span>
+<h1 style="margin:0;font-weight:800;font-size:clamp(36px,6vw,60px);line-height:1.02;letter-spacing:-.03em;color:#F6F4EC;max-width:640px;text-wrap:balance">Search &amp; AI Visibility Report</h1>
+<div style="display:flex;flex-direction:column;gap:6px;margin-top:8px"><span class="big" style="font-weight:700;font-size:28px;color:#FFF">Secure Foam</span><span style="font-size:16px;color:#8ED0DE">securefoam.com</span></div>
+<span style="align-self:flex-start;margin-top:6px;font-size:14px;font-weight:600;color:#0E3A42;background:#8ED0DE;padding:8px 14px;border-radius:999px">Reporting period: November 1 to 30, 2026</span>
+</div>
+<div class="g g4" style="gap:24px;border-top:1px solid #2F6672;padding-top:22px;position:relative">
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared for</span><span style="font-size:15px;line-height:1.4">Secure Foam</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared by</span><span style="font-size:15px;line-height:1.4">Spring Innovation, Inc.<br>Spring Websites</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Report date</span><span style="font-size:15px;line-height:1.4">December 17, 2026</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Questions</span><span style="font-size:15px;line-height:1.4;overflow-wrap:anywhere">hello@springwebsites.com</span></div>
+</div>
+</div></section>
+
+<section class="sec" id="summary"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 1</span>
+<h2>Executive summary</h2><p style="font-size:16px">SEO health measures how well the site is set up to be found on Google; AEO readiness measures how well AI assistants such as Gemini can find, understand and quote it. Secure Foam&#39;s one-page site is fast, indexed by Google and easy for AI tools to read, but it does not appear on the first two pages of Google for any of the 8 product searches we track, and no Google Business Profile or directory listing was found; AI assistants cited the site in 1 of 13 answers received and named it in 1 more. This is the first report, so there is no earlier score to compare with; Google showed the site about 2.9 times a day in November (87 times), the same daily rate as in October, when its data starts on the 17th (43 times in 15 days).</p></div>
+<div class="cards">
+<div class="card"><span class="label">SEO health</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="SEO health: 40 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="40 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">40</text></svg><div><span class="small">out of 100</span><span class="delta">First report</span></div></div>
+</div>
+<div class="card"><span class="label">AEO readiness</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="AEO readiness: 38 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="38 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">38</text></svg><div><span class="small">out of 100</span><span class="delta">First report</span></div></div>
+</div>
+<div class="card"><span class="label">Mobile speed</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="Mobile speed: 99 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="99 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">99</text></svg><div><span class="small">homepage, out of 100</span><span class="delta">First report</span></div></div>
+</div>
+<div class="card"><span class="label">Organic clicks</span><div class="row"><div><span class="big">2</span><span class="delta">0%</span><span class="small">vs. October 2 to 31, which also had 2 clicks; Google&#39;s data starts October 17</span></div></div></div>
+</div>
+<div class="g g2" style="gap:20px">
+<div class="box"><h3 id="working">What is working</h3><ul class="dots"><li>The homepage scores 99 of 100 for speed on a phone and shows its main content in 1.5 seconds.</li><li>Google has indexed the homepage: it was last crawled on December 13, 2026, with no blocking found.</li><li>All 62 images on the page carry alt text (a written description of the image), and the page has exactly 1 main heading.</li><li>The full page text loads without JavaScript, so search engines and AI tools can read it; Gemini cited the site when asked what Secure Foam offers.</li></ul></div>
+<div class="box"><h3 id="holding-back">What is holding you back</h3><ul class="dots gap"><li>The site does not appear on the first two pages of Google for any of the 8 product searches tracked, such as custom foam inserts and custom pelican case foam inserts.</li><li>The site is a single page: there are 0 pages for Pelican, gun or camera case inserts, pricing or common questions.</li><li>No Google Business Profile, Yelp, BBB or Facebook business listing was found for Secure Foam.</li><li>Both securefoam.com and www.securefoam.com show the same page with no canonical tag (a line that tells Google which address is the main one), so Google can see 2 copies.</li><li>The page has 0 structured data blocks (hidden labels that tell search engines and AI tools the business name, phone and services). There is no sitemap (the list of pages for Google), no robots.txt (the file that tells search and AI crawlers what they may read) and no llms.txt (a short summary file for AI tools): all three return 404 (page not found).</li></ul></div>
+</div>
+</div></div></section>
+
+<section class="sec" id="search"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 2</span>
+<h2>Search performance</h2></div>
+<div class="g g4" style="gap:12px"><div class="fig"><span class="label">Clicks</span><span class="big">2</span><span class="delta" style="font-size:13px">0%</span></div>
+<div class="fig"><span class="label">Impressions</span><span class="big">87</span><span class="delta" style="font-size:13px">Same per day</span></div>
+<div class="fig"><span class="label">Click rate (CTR)</span><span class="big">2.3%</span><span class="delta" style="font-size:13px">-2.4 points</span></div>
+<div class="fig"><span class="label">Avg. position</span><span class="big">41.7</span><span class="delta" style="font-size:13px">4.4 positions worse</span></div>
+</div>
+<div class="col"><h3 id="clicks-by-week">Organic clicks by week</h3>
+<svg class="chart" viewBox="0 0 704 172" role="img" aria-label="This period: Nov 1 to 7 2, Nov 8 to 14 0, Nov 15 to 21 0, Nov 22 to 30 0. Prior period: 0, 0, 0, 2."><line class="chart-grid" x1="44" y1="140" x2="696" y2="140"></line><text class="chart-axis" text-anchor="end" x="36" y="144">0</text><line class="chart-grid" x1="44" y1="96.7" x2="696" y2="96.7"></line><text class="chart-axis" text-anchor="end" x="36" y="100.7">1</text><line class="chart-grid" x1="44" y1="53.3" x2="696" y2="53.3"></line><text class="chart-axis" text-anchor="end" x="36" y="57.3">2</text><line class="chart-grid" x1="44" y1="10" x2="696" y2="10"></line><text class="chart-axis" text-anchor="end" x="36" y="14">3</text><text class="chart-axis" text-anchor="middle" x="70" y="164">Nov 1 to 7</text><text class="chart-axis" text-anchor="middle" x="250" y="164">Nov 8 to 14</text><text class="chart-axis" text-anchor="middle" x="430" y="164">Nov 15 to 21</text><text class="chart-axis" text-anchor="middle" x="610" y="164">Nov 22 to 30</text><polyline class="chart-prior" fill="none" points="70,140 250,140 430,140 610,53.3"></polyline><circle class="chart-prior-dot" cx="70" cy="140" r="4.5"></circle><circle class="chart-prior-dot" cx="250" cy="140" r="4.5"></circle><circle class="chart-prior-dot" cx="430" cy="140" r="4.5"></circle><circle class="chart-prior-dot" cx="610" cy="53.3" r="4.5"></circle><polyline class="chart-now" fill="none" points="70,53.3 250,140 430,140 610,140"></polyline><circle class="chart-now-dot" cx="70" cy="53.3" r="4.5"></circle><circle class="chart-now-dot" cx="250" cy="140" r="4.5"></circle><circle class="chart-now-dot" cx="430" cy="140" r="4.5"></circle><circle class="chart-now-dot" cx="610" cy="140" r="4.5"></circle><text class="chart-value" text-anchor="middle" x="70" y="42.3">2</text><text class="chart-value" text-anchor="middle" x="250" y="129">0</text><text class="chart-value" text-anchor="middle" x="430" y="129">0</text><text class="chart-value" text-anchor="middle" x="610" y="129">0</text></svg>
+<div class="key"><span>This period</span></div>
+
+<span class="say">Both November clicks came on November 3 and 4, and 40 of the 87 impressions came in the last 9 days; the second line is October 2 to 31, where Google&#39;s data only starts on October 17.</span></div>
+<div class="col"><h3 id="queries">Top search queries</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:38%">Query</th><th scope="col" style="width:11%" class=n>Clicks</th><th scope="col" style="width:15%" class=n>Impressions</th><th scope="col" style="width:10%" class=n>CTR</th><th scope="col" style="width:12%" class=n>Position</th><th scope="col" style="width:14%" class=n>Change</th></tr></thead>
+<tbody>
+<tr><th scope="row">securefoam</th><td class=n>1</td><td class=n>7</td><td class=n>14.3%</td><td class=n>1.3</td><td class=n>No prior</td></tr>
+<tr><th scope="row">custom foam inserts 6/900</th><td class=n>0</td><td class=n>36</td><td class=n>0.0%</td><td class=n>79.8</td><td class=n>Down 7.1</td></tr>
+<tr><th scope="row">custom foam inserts for military equipment</th><td class=n>0</td><td class=n>8</td><td class=n>0.0%</td><td class=n>28.8</td><td class=n>Down 14.8</td></tr>
+<tr><th scope="row">custom cut foam inserts</th><td class=n>0</td><td class=n>3</td><td class=n>0.0%</td><td class=n>58.3</td><td class=n>No prior</td></tr>
+<tr><th scope="row">custom protective foam cushioning</th><td class=n>0</td><td class=n>2</td><td class=n>0.0%</td><td class=n>24.5</td><td class=n>No prior</td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="landing-pages">Top landing pages</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:44%">Page</th><th scope="col" style="width:12%" class=n>Clicks</th><th scope="col" style="width:16%" class=n>Impressions</th><th scope="col" style="width:13%" class=n>CTR</th><th scope="col" style="width:15%" class=n>Position</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td class=n>2</td><td class=n>87</td><td class=n>2.3%</td><td class=n>41.7</td></tr>
+</tbody></table></div></div>
+<span class="note">Google Search Console, property https://securefoam.com/, November 1 to 30, 2026 compared with October 2 to 31, 2026 (no data before October 17). Impressions are the times Google showed the site in its results; 87 in 30 days in November and 43 in the 15 days of October data are both about 2.9 a day, so the +102% total change reflects the shorter October data, not growth. CTR, the click rate, is the share of those times someone clicked. Position for the page is an average across all searches. Google leaves rare searches out of the query list, so its rows add up to 56 of the 87 impressions.</span>
+<div class="col"><h3 id="rankings">Where you rank</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:46%">Customer search</th><th scope="col" style="width:18%">Your position</th><th scope="col" style="width:14%">Change</th><th scope="col" style="width:22%">Ranks first</th></tr></thead>
+<tbody>
+<tr><th scope="row">custom foam inserts</th><td>Not in top 18</td><td>First report</td><td>mycasebuilder.com</td></tr>
+<tr><th scope="row">custom foam inserts for cases</th><td>Not in top 19</td><td>First report</td><td>caseclub.com</td></tr>
+<tr><th scope="row">custom pelican case foam inserts</th><td>Not in top 19</td><td>First report</td><td>foam.pelican.com</td></tr>
+<tr><th scope="row">best custom foam inserts</th><td>Not in top 20</td><td>First report</td><td>foambymail.com</td></tr>
+<tr><th scope="row">how much do custom foam inserts cost</th><td>Not in top 20</td><td>First report</td><td>mycasebuilder.com</td></tr>
+<tr><th scope="row">who makes custom foam inserts for cases</th><td>Not in top 20</td><td>First report</td><td>mycasebuilder.com</td></tr>
+<tr><th scope="row">custom gun case foam inserts</th><td>Not in top 19</td><td>First report</td><td>gunfoam.com</td></tr>
+<tr><th scope="row">custom camera case foam inserts</th><td>Not in top 18</td><td>First report</td><td>mycasebuilder.com</td></tr>
+</tbody></table></div>
+<span class="note">Google results for the United States, first two pages, December 17, 2026. Search Console shows related longer searches at average positions 24.5 to 79.8 in November.</span></div>
+</div></div></section>
+
+
+<section class="sec" id="speed"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 3</span>
+<h2>Speed and performance</h2><p>The site has one page, so the homepage is the only page tested. LCP is how long the main content takes to appear, layout shift (CLS) is how much the page jumps while loading, and blocked time (TBT) is how long the page cannot respond to a tap; a score of 90 or more is in the testing tool&#39;s good band.</p></div>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:32%">Page</th><th scope="col" style="width:11%" class=n>Score</th><th scope="col" style="width:17%" class=n>Main content shown</th><th scope="col" style="width:13%" class=n>Layout shift</th><th scope="col" style="width:13%" class=n>Blocked time</th><th scope="col" style="width:14%">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td class=n>99</td><td class=n>1.5 s</td><td class=n>0.027</td><td class=n>80 ms</td><td><span class="chip good">Good</span></td></tr>
+</tbody></table></div>
+<span class="note">Google&#39;s targets on a phone: a score of 90 or more, main content shown within 2.5 seconds, layout shift under 0.1 and blocked time under 200 ms. Google Lighthouse (Google&#39;s page testing tool) on a phone, the middle of three tests, December 17, 2026.</span>
+</div></div></section>
+
+<section class="sec" id="technical"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 4</span>
+<h2>Technical and on-page audit</h2><p>1 page read on December 17, 2026: the site has no sitemap and its homepage links only to sections of itself, so it is a single page. The www address was also checked.</p></div>
+<div class="g g3" style="gap:12px">
+<div class="tile pass"><span class="big">7</span>Passed</div>
+<div class="tile needs-work"><span class="big">2</span>Need work</div>
+<div class="tile critical"><span class="big">2</span>Critical</div>
+</div>
+<div class="col"><h3 id="checks">Technical checks</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:25%">Check</th><th scope="col" style="width:17%">Status</th><th scope="col" style="width:58%">Finding</th></tr></thead>
+<tbody>
+<tr><th scope="row">Indexing and sitemap</th><td><span class="chip needs-work">Needs work</span></td><td>The homepage is indexed by Google (1 of 1 pages), but no sitemap (the list of pages for Google) exists: sitemap.xml returns 404 (page not found) and none is submitted in Search Console.</td></tr>
+<tr><th scope="row">HTTPS and redirects</th><td><span class="chip critical">Critical</span></td><td>http addresses move to https in 1 step, but https://www.securefoam.com/ and https://securefoam.com/ both show the same page, so the site lives at 2 addresses.</td></tr>
+<tr><th scope="row">Mobile usability</th><td><span class="chip pass">Pass</span></td><td>The page has a viewport tag (the setting that fits it to a phone screen). In 3 tests, Google&#39;s page testing tool did not flag buttons placed too close together or text too small to read; the tool lists only its top issues, so this does not prove there are none.</td></tr>
+<tr><th scope="row">Heading structure</th><td><span class="chip pass">Pass</span></td><td>1 of 1 pages has exactly 1 main heading (H1).</td></tr>
+<tr><th scope="row">Page speed</th><td><span class="chip pass">Pass</span></td><td>Middle of 3 phone tests: score 99 and main content in 1.5 seconds; 0 pages over 2.5 seconds.</td></tr>
+<tr><th scope="row">Titles and descriptions</th><td><span class="chip pass">Pass</span></td><td>Title is 60 characters and description 95 characters; 0 missing or duplicated.</td></tr>
+<tr><th scope="row">Image alt text</th><td><span class="chip pass">Pass</span></td><td>0 of 62 images are missing alt text.</td></tr>
+<tr><th scope="row">Canonical tags</th><td><span class="chip needs-work">Needs work</span></td><td>1 of 1 pages has no canonical tag (the line naming the main address of a page), which matters because the page is served at both the www and non-www address.</td></tr>
+<tr><th scope="row">Local business schema</th><td><span class="chip critical">Critical</span></td><td>0 structured data blocks on the site: no LocalBusiness or Organization markup (hidden labels giving search engines the business name, phone and services).</td></tr>
+<tr><th scope="row">Broken links</th><td><span class="chip pass">Pass</span></td><td>0 broken links within the site and 0 of 1 outbound links (links to other websites) broken.</td></tr>
+<tr><th scope="row">Orphan pages</th><td><span class="chip pass">Pass</span></td><td>0 orphan pages (pages no other page links to); the site has 1 page.</td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="pages">Pages with the most room to grow</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:26%">Page</th><th scope="col" style="width:28%">Customer search</th><th scope="col" style="width:46%">What we found</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td>custom pelican case foam inserts</td><td>The site&#39;s only page covers all 8 tracked searches. Pelican cases are mentioned once, in the About card Any Case Size (From pistol cases to full Pelican cases); gun and camera cases get one line each in the Industries section. The gallery photos have no visible captions, only alt text.</td></tr>
+<tr><th scope="row">/</th><td>how much do custom foam inserts cost</td><td>The page has no price guidance, lead time or questions section; the only mention of cost is a testimonial saying Worth every penny.</td></tr>
+<tr><th scope="row">/</th><td>custom foam inserts for military equipment</td><td>Google shows the page at an average position of 28.8 for this search (8 impressions in November), down from 14.0 in October.</td></tr>
+</tbody></table></div></div>
+<span class="note">Spring Websites site crawl, December 17, 2026, and Google Search Console URL inspection of the homepage.</span>
+</div></div></section>
+
+<section class="sec" id="ai-visibility"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 5</span>
+<h2>AI visibility (AEO)</h2><p>Answer Engine Optimization measures whether AI assistants can read your site and recommend you when customers ask a question.</p></div>
+<div class="card meter">
+<div style="flex:none;text-align:center"><svg width="104" height="104" viewBox="0 0 96 96" role="img" aria-label="AEO readiness: 38 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="38 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">38</text></svg><div class="small" style="font-weight:600">AEO readiness</div></div>
+<div class="bars"><div class="bar"><div><span>AI crawler access</span><strong>80</strong></div><div class="track"><i style="width:80%"></i></div></div>
+<div class="bar"><div><span>Structured data</span><strong>0</strong></div><div class="track"><i style="width:0%"></i></div></div>
+<div class="bar"><div><span>Answer-ready content</span><strong>80</strong></div><div class="track"><i style="width:80%"></i></div></div>
+<div class="bar"><div><span>Brand mentions and citations</span><strong>8</strong></div><div class="track"><i style="width:8%"></i></div></div>
+</div></div>
+<div class="g g2" style="gap:20px">
+<div class="col"><h3 id="crawlers">AI crawler access</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Crawler</th><th scope="col" style="width:38%">Access</th></tr></thead>
+<tbody>
+<tr><th scope="row">GPTBot (ChatGPT)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ClaudeBot (Claude)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">PerplexityBot</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">Google-Extended (Gemini)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">OAI-SearchBot (ChatGPT search)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ChatGPT-User</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">llms.txt file</th><td><span class="chip missing">Missing</span></td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="checklist">Readiness checklist</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Item</th><th scope="col" style="width:38%">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">FAQ schema<br><span class="small" style="font-weight:400">0 questions-and-answers sections and 0 FAQPage markup (hidden labels that mark questions and answers for search engines and AI tools) on the site.</span></th><td><span class="chip missing">Missing</span></td></tr>
+<tr><th scope="row">LocalBusiness schema<br><span class="small" style="font-weight:400">0 structured data blocks of any kind, so no LocalBusiness markup giving the business name, phone and hours.</span></th><td><span class="chip missing">Missing</span></td></tr>
+<tr><th scope="row">Answer-first intros<br><span class="small" style="font-weight:400">The homepage says what Secure Foam makes in its first two sentences, but has no questions-and-answers section, and there are no separate pages answering questions such as cost or Pelican cases. With no service pages, the homepage is scored as the only key page: 80 of 100.</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">Directory listings match<br><span class="small" style="font-weight:400">No listing found on Google Business Profile, Yelp, BBB or Facebook; Bing Places not verified. An Instagram account uses the name Secure-Foam by BPway.</span></th><td><span class="chip missing">Missing</span></td></tr>
+<tr><th scope="row">Google reviews<br><span class="small" style="font-weight:400">No Google Business Profile was found for Secure Foam, so there were no reviews to read.</span></th><td><span class="chip not-verified">Not verified</span></td></tr>
+</tbody></table></div></div>
+</div>
+<div class="col"><h3 id="assistants">What AI assistants said</h3>
+<span class="say">5 customer questions tested on December 17, 2026. Of 13 answers received, Secure Foam was cited in 1, named without a link in 1 and absent from 11.</span>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:40%">Customer question</th><th scope="col" style="width:15%" class=c>Gemini</th><th scope="col" style="width:15%" class=c>AI Mode</th><th scope="col" style="width:15%" class=c>AI Overview</th><th scope="col" style="width:15%" class=c>Bing Copilot</th></tr></thead>
+<tbody>
+<tr><th scope="row">Who is the best custom foam insert maker in the United States?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Who offers custom foam inserts for Pelican cases?</th><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">How much do custom foam inserts cost?</th><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip no-answer">No answer</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Secure Foam reviews</th><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip named">Named</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">What services does Secure Foam offer and what areas do they serve?</th><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+</tbody></table></div>
+<span class="note">Cited: the answer linked to your site. Named: mentioned without a link. Absent: not mentioned. No answer: the assistant gave none. Not tested: the question could not be asked this month. AI Mode and AI Overview are Google Search.</span></div>
+</div></div></section>
+
+
+<footer class="foot">Prepared by Spring Innovation, Inc.</footer>
+</main>
+<script>
+// Marks the section being read in the navigation. The links work without it.
+(function () {
+  var links = [].slice.call(document.querySelectorAll(".toc a"));
+  var items = links.map(function (a) { return { a: a, el: document.getElementById(a.getAttribute("href").slice(1)) }; }).filter(function (x) { return x.el; });
+  function mark() {
+    var line = 100, now = items[0]; // just under where a link lands
+    items.forEach(function (x) {
+      var top = x.el.getBoundingClientRect().top;
+      // Two parts side by side: the one that was clicked, else the first.
+      if (top <= line && (top !== now.el.getBoundingClientRect().top || "#" + x.el.id === location.hash)) now = x;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      // The end of the page: its last parts cannot reach the top.
+      now = items.filter(function (x) { return "#" + x.el.id === location.hash && x.el.getBoundingClientRect().top > line; })[0] || items[items.length - 1];
+    }
+    var section = now.a.closest("ul.toc > li").querySelector("a");
+    links.forEach(function (a) {
+      a.classList.toggle("in", a === section);
+      if (a === now.a) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", mark, { passive: true });
+  window.addEventListener("resize", mark);
+  window.addEventListener("hashchange", mark);
+  mark();
+})();
+</script>
+</body></html>
