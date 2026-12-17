@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO + AEO Report: Scalables</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{background:#fff;scroll-behavior:smooth}
+body{margin:0;display:grid;grid-template-columns:272px minmax(0,1fr);font-family:Inter,system-ui,sans-serif;color:#122024;background:#fff}
+a:focus-visible{outline:2px solid #0E7490;outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:3;background:#fff;padding:10px 14px;border-radius:8px;color:#0B5368}
+.nav{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:28px 16px;background:#F6F4EC;border-right:1px solid #D5DEE0}
+.brand{display:flex;align-items:center;gap:9px;padding:0 12px;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.who{margin:16px 12px 18px;font-size:12px;line-height:1.5;color:#3E4F54}
+.who strong{font-size:13px;color:#122024}
+.nav ul{list-style:none;margin:0;padding:0}
+.toc>li{margin-bottom:6px}
+.nav a{display:block;padding:7px 12px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.3;color:#0E3A42;text-decoration:none}
+.nav ul ul{margin-left:12px;border-left:1px solid #C9D6D9}
+.nav ul ul a{padding:5px 12px;border-radius:0 8px 8px 0;font-size:13px;font-weight:400;color:#3E4F54}
+.nav a:hover{background:#E6ECEA}
+.nav a.in{color:#0B5368}
+.nav a[aria-current]{background:#DDF1F5;color:#0B5368;font-weight:600}
+main{min-width:0}
+.sec,.sec [id]{scroll-margin-top:24px}
+.cover{position:relative;overflow:hidden;background:#0E3A42;color:#F6F4EC;padding:88px 56px 48px;display:flex;flex-direction:column;gap:72px}
+.cover>*{max-width:960px;width:100%;margin-inline:auto}
+.cover-mark{position:absolute;top:-90px;right:-90px;width:400px!important;height:400px;margin:0}
+.body{max-width:1072px;margin:0 auto;padding:56px 56px 0}
+.sec+.sec .body{padding-top:64px}
+.stack{display:flex;flex-direction:column;gap:28px}
+.g{display:grid}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chart{display:block;width:100%;height:auto}
+.tw{overflow-x:auto}
+.foot{max-width:960px;margin:64px auto 0;padding:16px 0 40px;border-top:1px solid #D5DEE0;font-size:12px;color:#3E4F54}
+@media (max-width:1180px){.g2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){
+body{display:block}
+.nav{z-index:2;height:auto;padding:10px 12px;border-right:0;border-bottom:1px solid #D5DEE0}
+.brand,.who,.nav ul ul{display:none}
+.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.toc>li{flex:none;margin:0}
+.nav a.in{background:#DDF1F5}
+.sec,.sec [id]{scroll-margin-top:72px}
+.cover{padding:56px 20px 36px;gap:48px}
+.cover-mark{display:none}
+.body{padding:40px 20px 0}
+.g3,.g4{grid-template-columns:minmax(0,1fr)}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tw .t{min-width:640px}
+.foot{margin:48px 20px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{display:block}.nav,.skip{display:none}h2,h3{break-after:avoid}tr,.g>div{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.foot{max-width:1072px;padding-inline:56px}
+@media (max-width:860px){.foot{padding-inline:0}}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0E7490}
+.col{display:flex;flex-direction:column;gap:8px}
+h1,h2,h3,.big{font-family:Manrope,Inter,sans-serif}
+h2{margin:0;font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.02em;color:#0E3A42}
+h3{margin:0;font-weight:700;font-size:18px;color:#0E3A42}
+p{margin:0;font-size:15px;line-height:1.55;text-wrap:pretty}
+.note{font-size:12px;line-height:1.5;color:#3E4F54}
+.say{font-size:13px;line-height:1.45;color:#3E4F54}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:#F6F4EC;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card .label,.fig .label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3E4F54}
+.row{display:flex;align-items:center;gap:14px;min-height:92px}
+.row>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.row svg{flex:none}
+.delta{font-size:14px;font-weight:600;color:#0B5368}
+.small{font-size:12px;color:#3E4F54}
+.card .big{font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;color:#0E3A42;overflow-wrap:anywhere}
+.card .big.words,.fig .big.words{font-size:20px;line-height:1.2;letter-spacing:0}
+.ring-bg{fill:none;stroke:#D3E3E7;stroke-width:10}
+.ring{fill:none;stroke:#0E7490;stroke-width:10;stroke-linecap:round}
+.ring-text{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:26px;fill:#0E3A42;text-anchor:middle}
+.box{border:1px solid #D5DEE0;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.dots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.dots li{position:relative;padding-left:18px;font-size:14px;line-height:1.5}
+.dots li::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:2px;background:#0E7490}
+.dots.gap li::before{background:#22B8CF}
+.fig{background:#F6F4EC;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.fig .big{font-weight:800;font-size:28px;line-height:1.1;color:#0E3A42}
+.tile{border-radius:12px;padding:14px 16px;display:flex;align-items:baseline;gap:10px;font-size:14px;font-weight:600}
+.tile .big{font-weight:800;font-size:32px;line-height:1}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pass,.allowed,.present,.good{background:#DDF1F5;color:#0B5368}
+.needs-work{background:#FCEBC5;color:#6B4300}
+.critical,.blocked,.missing,.slow{background:#F7D5CF;color:#7E1F14}
+.cited,.high{background:#0E3A42;color:#FFF}
+.named,.medium{background:#BFE6EE;color:#0B4A5C}
+.absent,.no-answer,.not-tested,.not-verified,.low{background:#FFF;color:#3E4F54;box-shadow:inset 0 0 0 1px #9FB0B4}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #D5DEE0;border-radius:10px;font-size:13px;line-height:1.4;color:#122024}
+.t thead th{background:#0E3A42;color:#FFF;font-weight:600;font-size:12px;padding:8px 12px;text-align:left;vertical-align:bottom}
+.t td,.t tbody th{padding:8px 12px;border-bottom:1px solid #E1E8EA;vertical-align:middle;text-align:left}
+.t tbody th{background:#FFF;font-weight:600;overflow-wrap:anywhere}
+.t tbody tr:last-child>*{border-bottom:0}
+.t .n{text-align:right;white-space:nowrap}
+.t .c{text-align:center}
+.meter{display:flex;flex-direction:row;align-items:center;gap:26px;padding:14px 22px}
+.meter>.bars{flex:1;display:flex;flex-direction:column;gap:9px;min-width:0}
+.meter .not-given{flex:none;max-width:200px;display:flex;flex-direction:column;gap:4px}
+.meter .not-given strong{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:18px;line-height:1.2;color:#0E3A42}
+.bar div:first-child{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.track{height:8px;border-radius:4px;background:#D3E3E7;overflow:hidden}
+.track i{display:block;height:8px;background:#0E7490}
+.chart-grid{stroke:#E1E8EA}
+.chart-axis{font:12px Inter,sans-serif;fill:#3E4F54}
+.chart-value{font:600 12px Inter,sans-serif;fill:#0B5368}
+.chart-now{stroke:#0E7490;stroke-width:3}
+.chart-now-dot{fill:#0E7490}
+.chart-prior{stroke:#6B8A91;stroke-width:2.5;stroke-dasharray:6 5}
+.chart-prior-dot{fill:#FFF;stroke:#6B8A91;stroke-width:2}
+.key{display:flex;gap:18px;font-size:12px;font-weight:600;color:#0B5368}
+.key span::before{content:"";display:inline-block;width:18px;border-top:3px solid #0E7490;vertical-align:middle;margin-right:6px}
+.key .prior{color:#4D666C}
+.key .prior::before{border-top:3px dashed #6B8A91}
+.fixes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.fixes li{display:flex;align-items:center;gap:16px;background:#F6F4EC;border-radius:12px;padding:16px 18px}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:#0E3A42;color:#FFF;font:800 16px Manrope,Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.fixes .grow{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13px;line-height:1.45;color:#3E4F54}
+.fixes strong{font-size:15px;font-weight:600;color:#122024}
+.cta{background:#0E3A42;border-radius:16px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#F6F4EC}
+.cta h3{font-size:22px;font-weight:800;color:#F6F4EC}
+.cta p{max-width:520px}
+.cta a{color:#FFF;font-size:16px;font-weight:600}
+@media (max-width:860px){.cta,.meter{flex-direction:column;align-items:flex-start}.meter>.bars{width:100%}.fixes li{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<a class="skip" href="#summary">Skip to the report</a>
+<nav class="nav" aria-label="Report sections">
+<div class="brand"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#0E3A42"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg><span>springwebsites</span></div>
+<p class="who">Website Review<br><strong>Scalables</strong></p>
+<ul class="toc">
+<li><a href="#top">Overview</a></li>
+<li><a href="#summary">Executive summary</a><ul><li><a href="#working">What is working</a></li><li><a href="#holding-back">What is holding you back</a></li></ul></li>
+<li><a href="#rankings">Where you rank on Google</a></li>
+<li><a href="#speed">Speed and performance</a></li>
+<li><a href="#technical">Technical and on-page audit</a><ul><li><a href="#checks">Technical checks</a></li><li><a href="#pages">Pages with the most room</a></li></ul></li>
+<li><a href="#ai-visibility">AI visibility (AEO)</a><ul><li><a href="#crawlers">AI crawler access</a></li><li><a href="#checklist">Readiness checklist</a></li><li><a href="#assistants">What AI assistants said</a></li></ul></li>
+<li><a href="#fixes">What we would fix</a></li>
+</ul>
+</nav>
+<main>
+<section class="sec" id="top"><div class="cover">
+<svg class="cover-mark" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#124C57"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg>
+<div style="display:flex;flex-direction:column;gap:22px;position:relative">
+<span class="eyebrow" style="font-size:13px;letter-spacing:.14em;color:#8ED0DE">SEO + AEO website review</span>
+<h1 style="margin:0;font-weight:800;font-size:clamp(36px,6vw,60px);line-height:1.02;letter-spacing:-.03em;color:#F6F4EC;max-width:640px;text-wrap:balance">How customers find you on Google and AI</h1>
+<div style="display:flex;flex-direction:column;gap:6px;margin-top:8px"><span class="big" style="font-weight:700;font-size:28px;color:#FFF">Scalables</span><span style="font-size:16px;color:#8ED0DE">scalables.com</span></div>
+<span style="align-self:flex-start;margin-top:6px;font-size:14px;font-weight:600;color:#0E3A42;background:#8ED0DE;padding:8px 14px;border-radius:999px">Reviewed December 17, 2026</span>
+</div>
+<div class="g g4" style="gap:24px;border-top:1px solid #2F6672;padding-top:22px;position:relative">
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared for</span><span style="font-size:15px;line-height:1.4">Scalables</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared by</span><span style="font-size:15px;line-height:1.4">Spring Innovation, Inc.<br>Spring Websites</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Report date</span><span style="font-size:15px;line-height:1.4">December 17, 2026</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Questions</span><span style="font-size:15px;line-height:1.4;overflow-wrap:anywhere">hello@springwebsites.com</span></div>
+</div>
+</div></section>
+
+<section class="sec" id="summary"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 1</span>
+<h2>Executive summary</h2><p style="font-size:16px">The Scalables website is fast, readable without running JavaScript and open to every AI crawler, and Google&#39;s AI tools cited scalables.com in all 6 answers to the 2 questions we asked that name Scalables. But scalables.com is not on Google&#39;s first two pages for any of 8 searches a lab engineer might type to find equipment like Daisy, and in all 4 AI answers to general buying questions the engines named other companies instead, so a researcher who does not already know the name Scalables is very unlikely to find it. The SEO score also counts local measures (map results, a Google Business Profile, local directories and local business markup), which count for less for a company that sells online nationwide.</p></div>
+<div class="cards">
+<div class="card"><span class="label">SEO health</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="SEO health: 35 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="35 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">35</text></svg><div><span class="small">out of 100</span></div></div>
+</div>
+<div class="card"><span class="label">AEO readiness</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="AEO readiness: 56 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="56 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">56</text></svg><div><span class="small">out of 100</span></div></div>
+</div>
+<div class="card"><span class="label">Mobile speed</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="Mobile speed: 98 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="98 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">98</text></svg><div><span class="small">homepage, out of 100</span></div></div>
+</div>
+
+</div>
+<div class="g g2" style="gap:20px">
+<div class="box"><h3 id="working">What is working</h3><ul class="dots"><li>Speed: the 4 pages we tested with Google&#39;s speed test on a phone score 98 to 100 and show their main content in 2.5 seconds or less (middle of three tests).</li><li>All 78 pages in the sitemap load, each has exactly one main heading and a canonical tag pointing to itself, and none is hidden from search engines.</li><li>All 6 AI crawlers we checked (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, OAI-SearchBot, ChatGPT-User) are allowed, and the site has a summary file for AI assistants (llms.txt) that describes the company and its products.</li><li>18 pages carry FAQ markup (code that labels questions and answers so search engines and AI assistants can read them directly), and the product pages carry Product markup.</li><li>Google&#39;s AI tools cited scalables.com in all 6 answers to the 2 questions we asked that name Scalables, and 2 of those answers gave the correct Branford street address.</li><li>0 of 499 images on the 78 pages lack alt text (the short description read by screen readers and search engines), and 0 of 78 page descriptions are missing or outside 70 to 160 characters.</li><li>scalables.com is first on Google for the searches &#34;scalables&#34; and &#34;scalables daisy&#34;.</li></ul></div>
+<div class="box"><h3 id="holding-back">What is holding you back</h3><ul class="dots gap"><li>0 of 8 lab equipment searches we ran show scalables.com on the first two pages of Google (18 to 20 results each).</li><li>In all 4 AI answers to general buying questions (best modular equipment, affordable pumps and valves, cost), Scalables was absent.</li><li>The FAQ page gives a placeholder support phone, (555) 123-4567, in its text and its FAQ markup, while 4 legal pages give (475) 441-3264 and the contact page gives none.</li><li>Asked for Scalables reviews, all 3 Google AI tools brought up similarly named companies such as ScaleLabs, ScaleLab and The Scalable Company.</li><li>Google AI Overviews twice linked the company to Wallingford, CT, once next to a LinkedIn citation; the site gives Branford, CT.</li><li>We could not find a Google Business Profile or any Google reviews for Scalables, and it is not listed on Yelp, BBB, Facebook, Labcompare or Biocompare.</li><li>13 pages link to /product/daisy-controller-app, which returns an error page (404), and 10 of 11 main pages have fewer than 500 words.</li></ul></div>
+</div>
+</div></div></section>
+
+<section class="sec" id="rankings"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 2</span>
+<h2>Where you rank on Google</h2><p>We searched Google (United States) for 8 phrases a lab engineer or scientist might use when looking for equipment like Daisy, and read the first two pages of results.</p></div>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:48%">Customer search</th><th scope="col" style="width:22%">Your position</th><th scope="col" style="width:30%">Ranks first</th></tr></thead>
+<tbody>
+<tr><th scope="row">modular lab automation</th><td>Not in top 18</td><td>highres.com</td></tr>
+<tr><th scope="row">affordable lab automation equipment</th><td>Not in top 20</td><td>vazymeglobal.com</td></tr>
+<tr><th scope="row">lab automation for academic labs</th><td>Not in top 20</td><td>reddit.com</td></tr>
+<tr><th scope="row">benchtop lab automation system</th><td>Not in top 19</td><td>ddw-online.com</td></tr>
+<tr><th scope="row">how much does lab automation equipment cost</th><td>Not in top 20</td><td>labx.com</td></tr>
+<tr><th scope="row">who makes affordable lab automation for research labs</th><td>Not in top 20</td><td>pubs.rsc.org</td></tr>
+<tr><th scope="row">programmable peristaltic pump for lab automation</th><td>Not in top 18</td><td>darwin-microfluidics.com</td></tr>
+<tr><th scope="row">rotary selector valve for lab automation</th><td>Not in top 18</td><td>darwin-microfluidics.com</td></tr>
+</tbody></table></div>
+<span class="note">Google United States results, first two pages, December 17, 2026. In the map results for &#34;lab automation branford ct&#34; the top three were LQ Mechatronics, ACDi Manufacturing Plant and HarcoSemco and Scalables was not in the top 10; map results are a local measure and matter less for a company that sells nationwide online.</span>
+</div></div></section>
+
+<section class="sec" id="speed"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 3</span>
+<h2>Speed and performance</h2><p>We tested the homepage and the first three key pages on a phone, three times each, and show the middle result.</p></div>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:32%">Page</th><th scope="col" style="width:11%" class=n>Score</th><th scope="col" style="width:17%" class=n>Main content shown</th><th scope="col" style="width:13%" class=n>Layout shift</th><th scope="col" style="width:13%" class=n>Blocked time</th><th scope="col" style="width:14%">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td class=n>98</td><td class=n>2.5 s</td><td class=n>0</td><td class=n>0 ms</td><td><span class="chip good">Good</span></td></tr>
+<tr><th scope="row">/application-notes</th><td class=n>99</td><td class=n>2.3 s</td><td class=n>0</td><td class=n>0 ms</td><td><span class="chip good">Good</span></td></tr>
+<tr><th scope="row">/applications</th><td class=n>100</td><td class=n>0.8 s</td><td class=n>0</td><td class=n>0 ms</td><td><span class="chip good">Good</span></td></tr>
+<tr><th scope="row">/download</th><td class=n>100</td><td class=n>0.8 s</td><td class=n>0</td><td class=n>0 ms</td><td><span class="chip good">Good</span></td></tr>
+</tbody></table></div>
+<span class="note">Google&#39;s targets on a phone: a score of 90 or more, main content shown within 2.5 seconds, layout shift under 0.1 and blocked time under 200 ms. Google&#39;s speed test on a phone, the middle of three tests for score and main content time, December 17, 2026. Layout shift and blocked time come from the first test. The homepage&#39;s main content appears at exactly 2.5 s, the limit for Good.</span>
+</div></div></section>
+
+<section class="sec" id="technical"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 4</span>
+<h2>Technical and on-page audit</h2><p>We read all 78 pages listed in the sitemap on December 17, 2026, the way a search engine first receives them, without running JavaScript; every page&#39;s headings and text were there.</p></div>
+<div class="g g3" style="gap:12px">
+<div class="tile pass"><span class="big">4</span>Passed</div>
+<div class="tile needs-work"><span class="big">5</span>Need work</div>
+<div class="tile critical"><span class="big">1</span>Critical</div>
+</div>
+<div class="col"><h3 id="checks">Technical checks</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:25%">Check</th><th scope="col" style="width:17%">Status</th><th scope="col" style="width:58%">Finding</th></tr></thead>
+<tbody>
+<tr><th scope="row">Indexing and sitemap</th><td><span class="chip not-verified">Not verified</span></td><td>78 of 78 sitemap pages load, 0 are set to noindex and 0 are blocked by robots.txt. Which pages Google has indexed needs Search Console access, which a public review does not have.</td></tr>
+<tr><th scope="row">HTTPS and redirects</th><td><span class="chip needs-work">Needs work</span></td><td>All 4 versions reach https://scalables.com/, but http://www.scalables.com takes 2 redirects instead of 1.</td></tr>
+<tr><th scope="row">Mobile usability</th><td><span class="chip needs-work">Needs work</span></td><td>Every saved page has a mobile viewport tag; Google&#39;s speed test flagged tap targets too small or too close together on the homepage in 3 of 3 tests.</td></tr>
+<tr><th scope="row">Heading structure</th><td><span class="chip pass">Pass</span></td><td>78 of 78 pages have exactly one main heading (H1). The homepage H1, &#34;Automation. For every lab.&#34;, names no product.</td></tr>
+<tr><th scope="row">Page speed</th><td><span class="chip pass">Pass</span></td><td>0 of 4 tested pages take over 2.5 s to show main content and all score 98 or more (middle of three tests); the homepage is at exactly 2.5 s because its main image is found late.</td></tr>
+<tr><th scope="row">Titles and descriptions</th><td><span class="chip needs-work">Needs work</span></td><td>0 titles or descriptions missing or duplicated and 0 of 78 descriptions outside 70 to 160 characters, but 23 of 78 titles fall outside 30 to 60 characters: 15 shorter (for example /blog and /category/news, 16, and /download, 21) and 8 longer (for example /revolutionize-your-experimental-setups-with-daisy-instruments, 73).</td></tr>
+<tr><th scope="row">Image alt text</th><td><span class="chip pass">Pass</span></td><td>0 of 499 images on the 78 pages lack alt text. 12 images on 4 pages have deliberately empty alt text, which is correct for decorative pictures.</td></tr>
+<tr><th scope="row">Canonical tags</th><td><span class="chip pass">Pass</span></td><td>78 of 78 pages have one canonical tag pointing to themselves on scalables.com; 0 missing or pointing elsewhere.</td></tr>
+<tr><th scope="row">Local business schema</th><td><span class="chip critical">Critical</span></td><td>None of the 78 pages has LocalBusiness markup (code that gives search engines a business&#39;s address, phone and hours). The site&#39;s Organization markup (code that describes the company) gives Branford, CT, with no street or phone. Scored as for any business, though it matters less for a company with no shop to visit.</td></tr>
+<tr><th scope="row">Broken links</th><td><span class="chip needs-work">Needs work</span></td><td>1 address, /product/daisy-controller-app, returns an error page (404) and is linked from 13 pages: 12 Daisy product pages and /effortless-plug-and-play-connectivity. 17 download links and 13 image links were not tested.</td></tr>
+<tr><th scope="row">Orphan pages</th><td><span class="chip needs-work">Needs work</span></td><td>1 of 78 sitemap pages, /product-category/software, has no link from any other page. /partnerships and /educational-partnerships are reached only through the drop-down menu, which needs JavaScript.</td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="pages">Pages with the most room to grow</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:26%">Page</th><th scope="col" style="width:28%">Customer search</th><th scope="col" style="width:46%">What we found</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td>modular lab automation</td><td>The words appear in the title, but the main heading is &#34;Automation. For every lab.&#34;; Google&#39;s first page for this search is vendor blogs (highres.com, retisoft.com, automata.tech) and papers.</td></tr>
+<tr><th scope="row">/faqs</th><td>how much does lab automation equipment cost</td><td>The page shows a placeholder phone, (555) 123-4567, in its text and FAQ markup; Google&#39;s AI answer to the cost question quoted LabX&#39;s range of $20,000 to $500,000 or more for new systems, and no Scalables page was cited. Daisy instruments show only &#34;Request Quote&#34;.</td></tr>
+<tr><th scope="row">/applications</th><td>lab automation for academic labs</td><td>About 210 words, and the first two sentences (&#34;Daisy instruments serve a wide range of scientific and industrial applications...&#34;) name no specific application.</td></tr>
+<tr><th scope="row">/product/daisy-rotary-valve</th><td>rotary selector valve for lab automation</td><td>The title &#34;Daisy Rotary Valve | 12-Port Selector Valve | Scalables&#34; matches the search, but the page is not in the top 18; darwin-microfluidics.com, precigenome.com and labsmith.com product pages win it.</td></tr>
+<tr><th scope="row">/application-notes</th><td>lab automation for academic labs</td><td>The title &#34;Application Notes | Scalables&#34; is 29 characters and names no topic, and the page lists 2 notes (droplet generation and real-time pH control).</td></tr>
+</tbody></table></div></div>
+<span class="note">Spring Websites site crawl of the 78 sitemap pages, December 17, 2026; links, images, word counts and opening lines were checked from the same saved pages.</span>
+</div></div></section>
+
+<section class="sec" id="ai-visibility"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 5</span>
+<h2>AI visibility (AEO)</h2><p>Answer Engine Optimization measures whether AI assistants can read your site and recommend you when customers ask a question.</p></div>
+<div class="card meter">
+<div style="flex:none;text-align:center"><svg width="104" height="104" viewBox="0 0 96 96" role="img" aria-label="AEO readiness: 56 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="56 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">56</text></svg><div class="small" style="font-weight:600">AEO readiness</div></div>
+<div class="bars"><div class="bar"><div><span>AI crawler access</span><strong>100</strong></div><div class="track"><i style="width:100%"></i></div></div>
+<div class="bar"><div><span>Structured data</span><strong>30</strong></div><div class="track"><i style="width:30%"></i></div></div>
+<div class="bar"><div><span>Answer-ready content</span><strong>63</strong></div><div class="track"><i style="width:63%"></i></div></div>
+<div class="bar"><div><span>Brand mentions and citations</span><strong>48</strong></div><div class="track"><i style="width:48%"></i></div></div>
+</div></div>
+<div class="g g2" style="gap:20px">
+<div class="col"><h3 id="crawlers">AI crawler access</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Crawler</th><th scope="col" style="width:38%">Access</th></tr></thead>
+<tbody>
+<tr><th scope="row">GPTBot (ChatGPT)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ClaudeBot (Claude)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">PerplexityBot</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">Google-Extended (Gemini)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">OAI-SearchBot (ChatGPT search)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ChatGPT-User</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">llms.txt file</th><td><span class="chip present">Present</span></td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="checklist">Readiness checklist</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Item</th><th scope="col" style="width:38%">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">FAQ schema<br><span class="small" style="font-weight:400">FAQ markup on 18 pages, including /faqs, /effortless-plug-and-play-connectivity and the product pages; the /faqs markup repeats the placeholder phone (555) 123-4567.</span></th><td><span class="chip pass">Pass</span></td></tr>
+<tr><th scope="row">LocalBusiness schema<br><span class="small" style="font-weight:400">Only Organization markup, with town and state but no street, phone or hours. It matters less for a company with no shop to visit.</span></th><td><span class="chip missing">Missing</span></td></tr>
+<tr><th scope="row">Answer-first intros<br><span class="small" style="font-weight:400">6 of 11 key pages say what they offer in their first two sentences (/application-notes, /download, /educational-partnerships, /partnerships, /shop, /video-tutorials); 5 do not (/applications, /effortless-plug-and-play-connectivity, /faqs, /registration, /revolutionize-your-experimental-setups-with-daisy-instruments).</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">Directory listings match<br><span class="small" style="font-weight:400">Not found on Yelp, BBB, Facebook, Labcompare or Biocompare; Bing Places could not be checked. The site&#39;s contact page lists 36 East Industrial Rd, Branford, CT 06405.</span></th><td><span class="chip missing">Missing</span></td></tr>
+<tr><th scope="row">Google reviews<br><span class="small" style="font-weight:400">We could not find a Google Business Profile or any Google reviews for Scalables, so this is left out of the score.</span></th><td><span class="chip not-verified">Not verified</span></td></tr>
+</tbody></table></div></div>
+</div>
+<div class="col"><h3 id="assistants">What AI assistants said</h3>
+<span class="say">5 customer questions tested on December 17, 2026. Of 10 answers received, Scalables was cited in 6, named without a link in 0 and absent from 4.</span>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:40%">Customer question</th><th scope="col" style="width:15%" class=c>Gemini</th><th scope="col" style="width:15%" class=c>AI Mode</th><th scope="col" style="width:15%" class=c>AI Overview</th><th scope="col" style="width:15%" class=c>Bing Copilot</th></tr></thead>
+<tbody>
+<tr><th scope="row">Who makes the best modular lab automation equipment for research labs?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Which companies sell affordable lab automation pumps and valves for academic labs in the US?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">How much does lab automation equipment cost?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip absent">Absent</span></td><td class=c><span class="chip no-answer">No answer</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Scalables lab automation reviews</th><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">What products does Scalables in Branford, CT offer and where do they ship?</th><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip cited">Cited</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+</tbody></table></div>
+<span class="note">Cited: the answer linked to your site. Named: mentioned without a link. Absent: not mentioned. No answer: the assistant gave none. Not tested: the question could not be asked. AI Mode and AI Overview are Google Search.</span></div>
+</div></div></section>
+
+<section class="sec" id="fixes"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 6</span>
+<h2>What we would fix</h2><p>These are the changes we would make first, starting with the ones that matter most to researchers deciding whether to buy from Scalables. Our assumptions: Scalables sells online to research, academic and startup labs across the US; in Google results its competitors are Darwin Microfluidics and Precigenome for pumps and valves and Tecan, Hamilton and Biomolecular Systems for lab automation, while Opentrons is named in forums and AI answers; local items in this review (map results, Business Profile, local directories, local business markup) count for less here.</p></div>
+<ol class="fixes"><li><span class="num">1</span><div class="grow"><strong>Replace the placeholder phone number on the FAQ page and show one real number site wide</strong><span>/faqs tells buyers and AI assistants to call (555) 123-4567, which is not a real number, while 4 legal pages give (475) 441-3264 and the contact page gives none; a buyer with a question may give up.</span></div><span class="chip high">High impact</span></li>
+<li><span class="num">2</span><div class="grow"><strong>Publish a page on what Daisy lab automation costs, with typical or starting price ranges if Scalables is willing to share them</strong><span>When asked about cost, Google&#39;s AI quoted LabX&#39;s range of $20,000 to $500,000 or more for new systems and cited no Scalables page. Daisy instruments are quote only today (the shop shows prices only for probes and accessories), so a buyer comparing budgets has no figure to go on.</span></div><span class="chip high">High impact</span></li>
+<li><span class="num">3</span><div class="grow"><strong>Build pages around the searches lab engineers use, starting with the homepage heading</strong><span>scalables.com is not on Google&#39;s first two pages for any of the 8 searches; the homepage heading &#34;Automation. For every lab.&#34; names no product, 10 of 11 main pages have under 500 words, 5 of 11 do not say what they offer in their first two sentences, and pump and valve searches go to Darwin Microfluidics and Precigenome.</span></div><span class="chip high">High impact</span></li>
+<li><span class="num">4</span><div class="grow"><strong>Get Scalables listed in the lab equipment directories and comparison sites AI assistants read</strong><span>AI answers to general buying questions drew on LabX, Lab Manager, Mordor Intelligence and supplier pages, and for pumps and valves named McMaster-Carr, Chemyx, LabSmith, The Lee Company and Cole-Parmer, not Scalables; it is not on Labcompare or Biocompare.</span></div><span class="chip medium">Medium impact</span></li>
+<li><span class="num">5</span><div class="grow"><strong>Make the company name and location the same on LinkedIn and every other profile</strong><span>Google AI Overviews twice linked the company to Wallingford, CT, once next to a LinkedIn citation, while the site says Branford; and all 3 Google AI tools mixed Scalables up with ScaleLabs, ScaleLab or The Scalable Company. Checking the LinkedIn company page and other profiles, and setting up a Google Business Profile, gives assistants one clear set of facts.</span></div><span class="chip medium">Medium impact</span></li>
+<li><span class="num">6</span><div class="grow"><strong>Collect public reviews and case studies from labs using Daisy</strong><span>Asked for Scalables reviews, all three Google AI tools said independent reviews are scarce, and we could not find a Google Business Profile or any Google reviews; real reviews give buyers and assistants something to point to.</span></div><span class="chip medium">Medium impact</span></li>
+<li><span class="num">7</span><div class="grow"><strong>Repair the dead Daisy Controller link and link to the page no other page reaches</strong><span>13 pages, including 12 Daisy product pages, send visitors to /product/daisy-controller-app, which returns an error page, and /product-category/software has no link from any other page.</span></div><span class="chip medium">Medium impact</span></li>
+<li><span class="num">8</span><div class="grow"><strong>Bring 23 page titles into the 30 to 60 character range</strong><span>15 titles are short, such as &#34;Downloads | Scalables&#34;, and say little in search results; 8 are long and get cut off.</span></div><span class="chip low">Low impact</span></li>
+<li><span class="num">9</span><div class="grow"><strong>Fix the homepage tap targets and make www addresses reach the site in one step</strong><span>Google&#39;s speed test flagged tap targets on the homepage in 3 of 3 phone tests, and http://www.scalables.com takes 2 redirects.</span></div><span class="chip low">Low impact</span></li>
+</ol>
+<div class="cta"><div class="col"><h3>Want this taken care of?</h3><p>Reply to this report and we will walk you through what we found and what it would take to fix it.</p></div><a href="mailto:hello@springwebsites.com">hello@springwebsites.com</a></div>
+</div></div></section>
+<footer class="foot">Prepared by Spring Innovation, Inc.</footer>
+</main>
+<script>
+// Marks the section being read in the navigation. The links work without it.
+(function () {
+  var links = [].slice.call(document.querySelectorAll(".toc a"));
+  var items = links.map(function (a) { return { a: a, el: document.getElementById(a.getAttribute("href").slice(1)) }; }).filter(function (x) { return x.el; });
+  function mark() {
+    var line = 100, now = items[0]; // just under where a link lands
+    items.forEach(function (x) {
+      var top = x.el.getBoundingClientRect().top;
+      // Two parts side by side: the one that was clicked, else the first.
+      if (top <= line && (top !== now.el.getBoundingClientRect().top || "#" + x.el.id === location.hash)) now = x;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      // The end of the page: its last parts cannot reach the top.
+      now = items.filter(function (x) { return "#" + x.el.id === location.hash && x.el.getBoundingClientRect().top > line; })[0] || items[items.length - 1];
+    }
+    var section = now.a.closest("ul.toc > li").querySelector("a");
+    links.forEach(function (a) {
+      a.classList.toggle("in", a === section);
+      if (a === now.a) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", mark, { passive: true });
+  window.addEventListener("resize", mark);
+  window.addEventListener("hashchange", mark);
+  mark();
+})();
+</script>
+</body></html>
