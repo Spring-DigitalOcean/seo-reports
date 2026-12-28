@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO + AEO Report: Alpha Electrolysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{background:#fff;scroll-behavior:smooth}
+body{margin:0;display:grid;grid-template-columns:272px minmax(0,1fr);font-family:Inter,system-ui,sans-serif;color:#122024;background:#fff}
+a:focus-visible{outline:2px solid #0E7490;outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:3;background:#fff;padding:10px 14px;border-radius:8px;color:#0B5368}
+.nav{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:28px 16px;background:#F6F4EC;border-right:1px solid #D5DEE0}
+.brand{display:flex;align-items:center;gap:9px;padding:0 12px;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.who{margin:16px 12px 18px;font-size:12px;line-height:1.5;color:#3E4F54}
+.who strong{font-size:13px;color:#122024}
+.nav ul{list-style:none;margin:0;padding:0}
+.toc>li{margin-bottom:6px}
+.nav a{display:block;padding:7px 12px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.3;color:#0E3A42;text-decoration:none}
+.nav ul ul{margin-left:12px;border-left:1px solid #C9D6D9}
+.nav ul ul a{padding:5px 12px;border-radius:0 8px 8px 0;font-size:13px;font-weight:400;color:#3E4F54}
+.nav a:hover{background:#E6ECEA}
+.nav a.in{color:#0B5368}
+.nav a[aria-current]{background:#DDF1F5;color:#0B5368;font-weight:600}
+main{min-width:0}
+.sec,.sec [id]{scroll-margin-top:24px}
+.cover{position:relative;overflow:hidden;background:#0E3A42;color:#F6F4EC;padding:88px 56px 48px;display:flex;flex-direction:column;gap:72px}
+.cover>*{max-width:960px;width:100%;margin-inline:auto}
+.cover-mark{position:absolute;top:-90px;right:-90px;width:400px!important;height:400px;margin:0}
+.body{max-width:1072px;margin:0 auto;padding:56px 56px 0}
+.sec+.sec .body{padding-top:64px}
+.stack{display:flex;flex-direction:column;gap:28px}
+.g{display:grid}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chart{display:block;width:100%;height:auto}
+.tw{overflow-x:auto}
+.foot{max-width:960px;margin:64px auto 0;padding:16px 0 40px;border-top:1px solid #D5DEE0;font-size:12px;color:#3E4F54}
+@media (max-width:1180px){.g2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){
+body{display:block}
+.nav{z-index:2;height:auto;padding:10px 12px;border-right:0;border-bottom:1px solid #D5DEE0}
+.brand,.who,.nav ul ul{display:none}
+.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.toc>li{flex:none;margin:0}
+.nav a.in{background:#DDF1F5}
+.sec,.sec [id]{scroll-margin-top:72px}
+.cover{padding:56px 20px 36px;gap:48px}
+.cover-mark{display:none}
+.body{padding:40px 20px 0}
+.g3,.g4{grid-template-columns:minmax(0,1fr)}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tw .t{min-width:640px}
+.foot{margin:48px 20px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{display:block}.nav,.skip{display:none}h2,h3{break-after:avoid}tr,.g>div{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.foot{max-width:1072px;padding-inline:56px}
+@media (max-width:860px){.foot{padding-inline:0}}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0E7490}
+.col{display:flex;flex-direction:column;gap:8px}
+h1,h2,h3,.big{font-family:Manrope,Inter,sans-serif}
+h2{margin:0;font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.02em;color:#0E3A42}
+h3{margin:0;font-weight:700;font-size:18px;color:#0E3A42}
+p{margin:0;font-size:15px;line-height:1.55;text-wrap:pretty}
+.note{font-size:12px;line-height:1.5;color:#3E4F54}
+.say{font-size:13px;line-height:1.45;color:#3E4F54}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:#F6F4EC;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card .label,.fig .label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3E4F54}
+.row{display:flex;align-items:center;gap:14px;min-height:92px}
+.row>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.row svg{flex:none}
+.delta{font-size:14px;font-weight:600;color:#0B5368}
+.small{font-size:12px;color:#3E4F54}
+.card .big{font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;color:#0E3A42;overflow-wrap:anywhere}
+.card .big.words,.fig .big.words{font-size:20px;line-height:1.2;letter-spacing:0}
+.ring-bg{fill:none;stroke:#D3E3E7;stroke-width:10}
+.ring{fill:none;stroke:#0E7490;stroke-width:10;stroke-linecap:round}
+.ring-text{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:26px;fill:#0E3A42;text-anchor:middle}
+.box{border:1px solid #D5DEE0;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.dots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.dots li{position:relative;padding-left:18px;font-size:14px;line-height:1.5}
+.dots li::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:2px;background:#0E7490}
+.dots.gap li::before{background:#22B8CF}
+.fig{background:#F6F4EC;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.fig .big{font-weight:800;font-size:28px;line-height:1.1;color:#0E3A42}
+.tile{border-radius:12px;padding:14px 16px;display:flex;align-items:baseline;gap:10px;font-size:14px;font-weight:600}
+.tile .big{font-weight:800;font-size:32px;line-height:1}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pass,.allowed,.present,.good{background:#DDF1F5;color:#0B5368}
+.needs-work{background:#FCEBC5;color:#6B4300}
+.critical,.blocked,.missing,.slow{background:#F7D5CF;color:#7E1F14}
+.cited,.high{background:#0E3A42;color:#FFF}
+.named,.medium{background:#BFE6EE;color:#0B4A5C}
+.absent,.no-answer,.not-tested,.not-verified,.low{background:#FFF;color:#3E4F54;box-shadow:inset 0 0 0 1px #9FB0B4}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #D5DEE0;border-radius:10px;font-size:13px;line-height:1.4;color:#122024}
+.t thead th{background:#0E3A42;color:#FFF;font-weight:600;font-size:12px;padding:8px 12px;text-align:left;vertical-align:bottom}
+.t td,.t tbody th{padding:8px 12px;border-bottom:1px solid #E1E8EA;vertical-align:middle;text-align:left}
+.t tbody th{background:#FFF;font-weight:600;overflow-wrap:anywhere}
+.t tbody tr:last-child>*{border-bottom:0}
+.t .n{text-align:right;white-space:nowrap}
+.t .c{text-align:center}
+.meter{display:flex;flex-direction:row;align-items:center;gap:26px;padding:14px 22px}
+.meter>.bars{flex:1;display:flex;flex-direction:column;gap:9px;min-width:0}
+.meter .not-given{flex:none;max-width:200px;display:flex;flex-direction:column;gap:4px}
+.meter .not-given strong{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:18px;line-height:1.2;color:#0E3A42}
+.bar div:first-child{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.track{height:8px;border-radius:4px;background:#D3E3E7;overflow:hidden}
+.track i{display:block;height:8px;background:#0E7490}
+.chart-grid{stroke:#E1E8EA}
+.chart-axis{font:12px Inter,sans-serif;fill:#3E4F54}
+.chart-value{font:600 12px Inter,sans-serif;fill:#0B5368}
+.chart-now{stroke:#0E7490;stroke-width:3}
+.chart-now-dot{fill:#0E7490}
+.chart-prior{stroke:#6B8A91;stroke-width:2.5;stroke-dasharray:6 5}
+.chart-prior-dot{fill:#FFF;stroke:#6B8A91;stroke-width:2}
+.key{display:flex;gap:18px;font-size:12px;font-weight:600;color:#0B5368}
+.key span::before{content:"";display:inline-block;width:18px;border-top:3px solid #0E7490;vertical-align:middle;margin-right:6px}
+.key .prior{color:#4D666C}
+.key .prior::before{border-top:3px dashed #6B8A91}
+.fixes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.fixes li{display:flex;align-items:center;gap:16px;background:#F6F4EC;border-radius:12px;padding:16px 18px}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:#0E3A42;color:#FFF;font:800 16px Manrope,Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.fixes .grow{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13px;line-height:1.45;color:#3E4F54}
+.fixes strong{font-size:15px;font-weight:600;color:#122024}
+.cta{background:#0E3A42;border-radius:16px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#F6F4EC}
+.cta h3{font-size:22px;font-weight:800;color:#F6F4EC}
+.cta p{max-width:520px}
+.cta a{color:#FFF;font-size:16px;font-weight:600}
+@media (max-width:860px){.cta,.meter{flex-direction:column;align-items:flex-start}.meter>.bars{width:100%}.fixes li{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<a class="skip" href="#summary">Skip to the report</a>
+<nav class="nav" aria-label="Report sections">
+<div class="brand"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#0E3A42"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg><span>springwebsites</span></div>
+<p class="who">SEO + AEO Report<br><strong>Alpha Electrolysis</strong></p>
+<ul class="toc">
+<li><a href="#top">Overview</a></li>
+<li><a href="#summary">Executive summary</a><ul><li><a href="#working">What is working</a></li><li><a href="#holding-back">What is holding you back</a></li></ul></li>
+<li><a href="#search">Search performance</a><ul><li><a href="#clicks-by-week">Organic clicks by week</a></li><li><a href="#queries">Top search queries</a></li><li><a href="#landing-pages">Top landing pages</a></li><li><a href="#rankings">Where you rank</a></li></ul></li>
+
+<li><a href="#speed">Speed and performance</a></li>
+<li><a href="#technical">Technical and on-page audit</a><ul><li><a href="#checks">Technical checks</a></li><li><a href="#pages">Pages with the most room</a></li></ul></li>
+<li><a href="#ai-visibility">AI visibility (AEO)</a><ul><li><a href="#crawlers">AI crawler access</a></li><li><a href="#checklist">Readiness checklist</a></li><li><a href="#assistants">What AI assistants said</a></li></ul></li>
+
+</ul>
+</nav>
+<main>
+<section class="sec" id="top"><div class="cover">
+<svg class="cover-mark" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="2" y="2" width="16" height="16" rx="4" fill="#124C57"></rect>
+<rect x="22" y="2" width="16" height="16" rx="4" fill="#0E7490"></rect>
+<rect x="2" y="22" width="16" height="16" rx="4" fill="#8ED0DE"></rect>
+<path d="M22 30C22 25 26 22 38 22C38 34 34 38 30 38C25 38 22 35 22 30Z" fill="#22B8CF"></path>
+</svg>
+<div style="display:flex;flex-direction:column;gap:22px;position:relative">
+<span class="eyebrow" style="font-size:13px;letter-spacing:.14em;color:#8ED0DE">SEO + AEO visibility report</span>
+<h1 style="margin:0;font-weight:800;font-size:clamp(36px,6vw,60px);line-height:1.02;letter-spacing:-.03em;color:#F6F4EC;max-width:640px;text-wrap:balance">Search &amp; AI Visibility Report</h1>
+<div style="display:flex;flex-direction:column;gap:6px;margin-top:8px"><span class="big" style="font-weight:700;font-size:28px;color:#FFF">Alpha Electrolysis</span><span style="font-size:16px;color:#8ED0DE">alphaelectrolysisct.com</span></div>
+<span style="align-self:flex-start;margin-top:6px;font-size:14px;font-weight:600;color:#0E3A42;background:#8ED0DE;padding:8px 14px;border-radius:999px">Reporting period: December 4 to 26, 2026</span>
+</div>
+<div class="g g4" style="gap:24px;border-top:1px solid #2F6672;padding-top:22px;position:relative">
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared for</span><span style="font-size:15px;line-height:1.4">Alpha Electrolysis</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Prepared by</span><span style="font-size:15px;line-height:1.4">Spring Innovation, Inc.<br>Spring Websites</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Report date</span><span style="font-size:15px;line-height:1.4">December 27, 2026</span></div>
+<div class="col" style="gap:4px"><span class="eyebrow" style="color:#8ED0DE">Questions</span><span style="font-size:15px;line-height:1.4;overflow-wrap:anywhere">hello@springwebsites.com</span></div>
+</div>
+</div></section>
+
+<section class="sec" id="summary"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 1</span>
+<h2>Executive summary</h2><p style="font-size:16px">Alpha Electrolysis was first in our Google checks for &#34;electrolysis Wallingford CT&#34; and has a 4.9 rating from 110 Google reviews. Some old web addresses now show a &#34;page not found&#34; error, and some online listings show an earlier street address or different opening hours. AI answers could not be tested this time, and no overall SEO or AI score is given.</p></div>
+<div class="cards">
+<div class="card"><span class="label">SEO health</span>
+<div class="row"><div><span class="big words">Not available</span><span class="small">No agreed scoring method yet</span></div></div></div>
+<div class="card"><span class="label">AEO readiness</span>
+<div class="row"><div><span class="big words">Not available</span><span class="small">AI answers could not be tested</span></div></div></div>
+<div class="card"><span class="label">Mobile speed</span>
+<div class="row"><svg width="92" height="92" viewBox="0 0 96 96" role="img" aria-label="Mobile speed: 93 out of 100"><circle class="ring-bg" cx="48" cy="48" r="40"></circle><circle class="ring" cx="48" cy="48" r="40" pathLength="100" stroke-dasharray="93 100" transform="rotate(-90 48 48)"></circle><text class="ring-text" x="48" y="57">93</text></svg><div><span class="small">homepage, out of 100</span><span class="delta">First report</span></div></div>
+</div>
+<div class="card"><span class="label">Organic clicks</span><div class="row"><div><span class="big">18</span><span class="delta">First report</span><span class="small">December 4 to 26</span></div></div></div>
+</div>
+<div class="g g2" style="gap:20px">
+<div class="box"><h3 id="working">What is working</h3><ul class="dots"><li>In our first and repeat Google checks on December 27 the website was 1st for &#34;electrolysis Wallingford CT&#34; and &#34;transgender electrolysis Connecticut&#34;, and 3rd for &#34;permanent hair removal Wallingford CT&#34;.</li><li>The Google Business Profile has a 4.9 rating from 110 reviews, and its address, phone and hours match the website.</li><li>All 25 pages in the sitemap load, and all 25 have their own title, description and business markup.</li><li>All 5 pages checked in Search Console are indexed by Google.</li><li>Search and AI crawlers are allowed by robots.txt, and an llms.txt file is in place.</li></ul></div>
+<div class="box"><h3 id="holding-back">What is holding you back</h3><ul class="dots gap"><li>3 of 7 old page addresses tested show &#34;page not found&#34;, including one that Search Console still lists as indexed.</li><li>A Facebook page and one of two MapQuest listings show an 850 North Main Street address instead of 345 Main St.</li><li>The MapQuest listing for 345 Main St and Google&#39;s Yelp result show 10 am openings on some days; the website and Google profile say 9 am.</li><li>Google showed the site 5,247 times from December 4 to 26 and it received 18 clicks.</li><li>2 of 4 tested pages were rated &#34;Needs work&#34; for mobile speed: the homepage (main content at 3.1 seconds) and What Is Electrolysis (score 80).</li><li>None of the 6 newest Google reviews has a reply from the business.</li><li>The newest article on the site is dated March 26, 2022.</li></ul></div>
+</div>
+</div></div></section>
+
+<section class="sec" id="search"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 2</span>
+<h2>Search performance</h2></div>
+<div class="g g4" style="gap:12px"><div class="fig"><span class="label">Clicks</span><span class="big">18</span><span class="delta" style="font-size:13px">First report</span></div>
+<div class="fig"><span class="label">Impressions</span><span class="big">5,247</span><span class="delta" style="font-size:13px">First report</span></div>
+<div class="fig"><span class="label">Average CTR</span><span class="big">0.34%</span><span class="delta" style="font-size:13px">First report</span></div>
+<div class="fig"><span class="label">Avg. position</span><span class="big">33.0</span><span class="delta" style="font-size:13px">First report</span></div>
+</div>
+<div class="col"><h3 id="clicks-by-week">Organic clicks by week</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:40%">Week</th><th scope="col" style="width:20%" class=n>Clicks</th><th scope="col" style="width:20%" class=n>Impressions</th><th scope="col" style="width:20%" class=n>CTR</th></tr></thead>
+<tbody>
+<tr><th scope="row">December 4 to 10</th><td class=n>5</td><td class=n>1,383</td><td class=n>0.36%</td></tr>
+<tr><th scope="row">December 11 to 17</th><td class=n>5</td><td class=n>1,813</td><td class=n>0.28%</td></tr>
+<tr><th scope="row">December 18 to 24</th><td class=n>6</td><td class=n>1,704</td><td class=n>0.35%</td></tr>
+<tr><th scope="row">December 25 to 26, 2 days</th><td class=n>2</td><td class=n>347</td><td class=n>0.58%</td></tr>
+</tbody></table></div>
+<span class="say">Search Console data for this property starts on December 4; the three full weeks had 5, 5 and 6 clicks.</span></div>
+<div class="col"><h3 id="queries">Top search queries</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:38%">Query</th><th scope="col" style="width:11%" class=n>Clicks</th><th scope="col" style="width:15%" class=n>Impressions</th><th scope="col" style="width:10%" class=n>CTR</th><th scope="col" style="width:12%" class=n>Position</th><th scope="col" style="width:14%" class=n>Change</th></tr></thead>
+<tbody>
+<tr><th scope="row">alpha electrolysis</th><td class=n>5</td><td class=n>31</td><td class=n>16.13%</td><td class=n>6.2</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis near me</th><td class=n>1</td><td class=n>147</td><td class=n>0.68%</td><td class=n>7.8</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis hair removal near me</th><td class=n>1</td><td class=n>21</td><td class=n>4.76%</td><td class=n>6.7</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis hair removal</th><td class=n>0</td><td class=n>247</td><td class=n>0.00%</td><td class=n>52.8</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis</th><td class=n>0</td><td class=n>230</td><td class=n>0.00%</td><td class=n>50.7</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis aftercare</th><td class=n>0</td><td class=n>187</td><td class=n>0.00%</td><td class=n>57.7</td><td class=n>No prior</td></tr>
+<tr><th scope="row">transgender electrolysis</th><td class=n>0</td><td class=n>115</td><td class=n>0.00%</td><td class=n>66.9</td><td class=n>No prior</td></tr>
+<tr><th scope="row">multi probe electrolysis</th><td class=n>0</td><td class=n>75</td><td class=n>0.00%</td><td class=n>36.9</td><td class=n>No prior</td></tr>
+<tr><th scope="row">galvanic electrolysis</th><td class=n>0</td><td class=n>73</td><td class=n>0.00%</td><td class=n>53.4</td><td class=n>No prior</td></tr>
+<tr><th scope="row">whole body electrolysis</th><td class=n>0</td><td class=n>72</td><td class=n>0.00%</td><td class=n>41.3</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis on buttocks</th><td class=n>0</td><td class=n>59</td><td class=n>0.00%</td><td class=n>30.6</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis mole removal</th><td class=n>0</td><td class=n>46</td><td class=n>0.00%</td><td class=n>80.9</td><td class=n>No prior</td></tr>
+<tr><th scope="row">hairline electrolysis</th><td class=n>0</td><td class=n>39</td><td class=n>0.00%</td><td class=n>44.4</td><td class=n>No prior</td></tr>
+<tr><th scope="row">facial hair electrolysis</th><td class=n>0</td><td class=n>37</td><td class=n>0.00%</td><td class=n>71.5</td><td class=n>No prior</td></tr>
+<tr><th scope="row">full body electrolysis</th><td class=n>0</td><td class=n>34</td><td class=n>0.00%</td><td class=n>59.5</td><td class=n>No prior</td></tr>
+<tr><th scope="row">hair electrolysis</th><td class=n>0</td><td class=n>34</td><td class=n>0.00%</td><td class=n>24.0</td><td class=n>No prior</td></tr>
+<tr><th scope="row">american academy dermatology laser hair removal fine light hair electrolysis</th><td class=n>0</td><td class=n>33</td><td class=n>0.00%</td><td class=n>76.1</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis for blonde hair</th><td class=n>0</td><td class=n>33</td><td class=n>0.00%</td><td class=n>65.5</td><td class=n>No prior</td></tr>
+<tr><th scope="row">electrolysis laser hair removal</th><td class=n>0</td><td class=n>32</td><td class=n>0.00%</td><td class=n>47.6</td><td class=n>No prior</td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="landing-pages">Top landing pages</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:44%">Page</th><th scope="col" style="width:12%" class=n>Clicks</th><th scope="col" style="width:16%" class=n>Impressions</th><th scope="col" style="width:13%" class=n>CTR</th><th scope="col" style="width:15%" class=n>Position</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td class=n>8</td><td class=n>717</td><td class=n>1.12%</td><td class=n>7.9</td></tr>
+<tr><th scope="row">/electrolysis-for-pilonidal-cysts/</th><td class=n>3</td><td class=n>62</td><td class=n>4.84%</td><td class=n>24.1</td></tr>
+<tr><th scope="row">/about/</th><td class=n>2</td><td class=n>132</td><td class=n>1.52%</td><td class=n>6.2</td></tr>
+<tr><th scope="row">/transgender_hair_removal-near-me/</th><td class=n>2</td><td class=n>244</td><td class=n>0.82%</td><td class=n>50.3</td></tr>
+<tr><th scope="row">/electrolysis-after-laser-treatment-failed/</th><td class=n>1</td><td class=n>91</td><td class=n>1.10%</td><td class=n>12.8</td></tr>
+<tr><th scope="row">/electrolysis-aftercare/</th><td class=n>1</td><td class=n>402</td><td class=n>0.25%</td><td class=n>38.8</td></tr>
+<tr><th scope="row">/prices/</th><td class=n>1</td><td class=n>882</td><td class=n>0.11%</td><td class=n>22.9</td></tr>
+<tr><th scope="row">/what-is-electrolysis/</th><td class=n>0</td><td class=n>1,065</td><td class=n>0.00%</td><td class=n>53.9</td></tr>
+<tr><th scope="row">/the-3-methods-used-in-electrolysis/</th><td class=n>0</td><td class=n>776</td><td class=n>0.00%</td><td class=n>29.5</td></tr>
+<tr><th scope="row">/permanent-hair-removal-servicelysis/</th><td class=n>0</td><td class=n>369</td><td class=n>0.00%</td><td class=n>44.6</td></tr>
+<tr><th scope="row">/electrolysis-removes-red-hair/</th><td class=n>0</td><td class=n>248</td><td class=n>0.00%</td><td class=n>21.3</td></tr>
+<tr><th scope="row">/what-is-electrolysis/laser-vs-electrolysis-hair-removal/</th><td class=n>0</td><td class=n>203</td><td class=n>0.00%</td><td class=n>47.1</td></tr>
+<tr><th scope="row">/testimonials/</th><td class=n>0</td><td class=n>131</td><td class=n>0.00%</td><td class=n>15.8</td></tr>
+<tr><th scope="row">/services/</th><td class=n>0</td><td class=n>96</td><td class=n>0.00%</td><td class=n>5.1</td></tr>
+<tr><th scope="row">/contact/</th><td class=n>0</td><td class=n>74</td><td class=n>0.00%</td><td class=n>8.5</td></tr>
+<tr><th scope="row">/why-choose-electrolysis-versus-laser-hair-removal/</th><td class=n>0</td><td class=n>55</td><td class=n>0.00%</td><td class=n>39.3</td></tr>
+<tr><th scope="row">/electrolysis-for-the-transgender-community/</th><td class=n>0</td><td class=n>49</td><td class=n>0.00%</td><td class=n>30.5</td></tr>
+<tr><th scope="row">/faqs/</th><td class=n>0</td><td class=n>45</td><td class=n>0.00%</td><td class=n>4.9</td></tr>
+<tr><th scope="row">/home-old/</th><td class=n>0</td><td class=n>33</td><td class=n>0.00%</td><td class=n>3.8</td></tr>
+<tr><th scope="row">/news/</th><td class=n>0</td><td class=n>23</td><td class=n>0.00%</td><td class=n>36.7</td></tr>
+<tr><th scope="row">/thick-hair-and-pilonidal-cysts/</th><td class=n>0</td><td class=n>15</td><td class=n>0.00%</td><td class=n>8.1</td></tr>
+<tr><th scope="row">/electrolysis-makes-better-athletes/</th><td class=n>0</td><td class=n>13</td><td class=n>0.00%</td><td class=n>11.9</td></tr>
+<tr><th scope="row">/truth-about-permanent-hair-removal/</th><td class=n>0</td><td class=n>13</td><td class=n>0.00%</td><td class=n>8.2</td></tr>
+<tr><th scope="row">/thick-hair-and-pilonidal-cysts/couple-in-tight-jeans/</th><td class=n>0</td><td class=n>3</td><td class=n>0.00%</td><td class=n>4.7</td></tr>
+</tbody></table></div></div>
+<span class="note">Google Search Console, property https://www.alphaelectrolysisct.com/, web search, December 4 to 26, 2026. Queries table: every query with a click, and every other query with 30 or more impressions, ordered by clicks, then impressions, out of 507 queries.</span>
+<div class="col"><h3 id="rankings">Where you rank</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:46%">Customer search</th><th scope="col" style="width:18%">Your position</th><th scope="col" style="width:14%">Change</th><th scope="col" style="width:22%">Ranks first</th></tr></thead>
+<tbody>
+<tr><th scope="row">electrolysis Wallingford CT</th><td>1</td><td>First report</td><td>alphaelectrolysisct.com</td></tr>
+<tr><th scope="row">permanent hair removal Wallingford CT</th><td>3</td><td>First report</td><td>parkavenuesthetics.com</td></tr>
+<tr><th scope="row">electrolysis New Haven CT</th><td>10</td><td>First report</td><td>electrology.com</td></tr>
+<tr><th scope="row">electrolysis Cheshire CT</th><td>6</td><td>First report</td><td>electrolysisskincheshire.com</td></tr>
+<tr><th scope="row">electrolysis Meriden CT</th><td>6</td><td>First report</td><td>absolutelynohair.com</td></tr>
+<tr><th scope="row">electrolysis Middletown CT</th><td>6</td><td>First report</td><td>yelp.com</td></tr>
+<tr><th scope="row">transgender electrolysis Connecticut</th><td>1</td><td>First report</td><td>alphaelectrolysisct.com</td></tr>
+<tr><th scope="row">electrolysis for pilonidal cysts Connecticut</th><td>1</td><td>First report</td><td>alphaelectrolysisct.com</td></tr>
+<tr><th scope="row">electrolysis cost Connecticut</th><td>1</td><td>First report</td><td>alphaelectrolysisct.com</td></tr>
+</tbody></table></div>
+<span class="note">The table is one snapshot: Google organic results through Serper, searched from the town or state named, December 27, 2026, map listings not counted. Positions moved between repeat checks that day: New Haven 6 to 10, Meriden 3 to 6, Middletown 6 to not in the first two pages, pilonidal cysts 1 to 10, cost 1 to 2.</span></div>
+</div></div></section>
+
+
+<section class="sec" id="speed"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 3</span>
+<h2>Speed and performance</h2><p>4 pages were tested as a phone visitor would load them, and scores varied between runs: the homepage scored 87 to 95 in four runs and What Is Electrolysis 73 to 94. No real-visitor speed data exists yet for this site.</p></div>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:32%">Page</th><th scope="col" style="width:11%" class=n>Score</th><th scope="col" style="width:17%" class=n>Main content shown</th><th scope="col" style="width:13%" class=n>Layout shift</th><th scope="col" style="width:13%" class=n>Blocked time</th><th scope="col" style="width:14%">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row">/</th><td class=n>93</td><td class=n>3.1 s</td><td class=n>0</td><td class=n>60 ms</td><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">/prices/</th><td class=n>99</td><td class=n>1.8 s</td><td class=n>0</td><td class=n>0 ms</td><td><span class="chip good">Good</span></td></tr>
+<tr><th scope="row">/what-is-electrolysis/</th><td class=n>80</td><td class=n>1.8 s</td><td class=n>0</td><td class=n>650 ms</td><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">/contact/</th><td class=n>99</td><td class=n>1.8 s</td><td class=n>0.011</td><td class=n>20 ms</td><td><span class="chip good">Good</span></td></tr>
+</tbody></table></div>
+<span class="note">Google&#39;s targets on a phone: a score of 90 or more, main content shown within 2.5 seconds, layout shift under 0.1 and blocked time under 200 ms. Google Lighthouse on a phone through PageSpeed Insights, the middle of the first three tests of each page, December 27, 2026. The ranges above also include one extra run.</span>
+</div></div></section>
+
+<section class="sec" id="technical"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 4</span>
+<h2>Technical and on-page audit</h2><p>All 25 pages in the sitemap were read on December 27, 2026, along with 7 old page addresses, 5 of which Search Console has a record of.</p></div>
+<div class="g g3" style="gap:12px">
+<div class="tile pass"><span class="big">8</span>Passed</div>
+<div class="tile needs-work"><span class="big">6</span>Need work</div>
+<div class="tile critical"><span class="big">0</span>Critical</div>
+</div>
+<div class="col"><h3 id="checks">Technical checks</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:25%">Check</th><th scope="col" style="width:17%">Status</th><th scope="col" style="width:58%">Finding</th></tr></thead>
+<tbody>
+<tr><th scope="row">Secure connection and redirects</th><td><span class="chip pass">Pass</span></td><td>The http and non-www addresses end at https://www.alphaelectrolysisct.com/; the plain http address takes two steps.</td></tr>
+<tr><th scope="row">Indexing and sitemap</th><td><span class="chip needs-work">Needs work</span></td><td>5 of 5 checked pages are indexed and the sitemap lists 25 pages. An old sitemap, page-sitemap.xml, is still submitted to Google and returns &#34;page not found&#34; (1 error).</td></tr>
+<tr><th scope="row">Old page addresses</th><td><span class="chip needs-work">Needs work</span></td><td>Of 7 old page addresses tested, 4 redirect and 3 return &#34;page not found&#34;. Search Console lists one of the 3 as indexed, one as excluded and has no record of the third.</td></tr>
+<tr><th scope="row">robots.txt</th><td><span class="chip pass">Pass</span></td><td>Crawlers are allowed and the sitemap is named.</td></tr>
+<tr><th scope="row">Titles and descriptions</th><td><span class="chip pass">Pass</span></td><td>All 25 pages have their own title and description. The 2020 reopening notice has a short description of about 100 characters.</td></tr>
+<tr><th scope="row">Main headings</th><td><span class="chip needs-work">Needs work</span></td><td>Every page has one main heading, but the homepage heading names neither electrolysis nor Wallingford.</td></tr>
+<tr><th scope="row">Canonical addresses</th><td><span class="chip pass">Pass</span></td><td>All 25 pages name their own address as the main one.</td></tr>
+<tr><th scope="row">Structured data</th><td><span class="chip pass">Pass</span></td><td>All 25 pages carry business markup, 12 articles carry article markup and 3 pages carry FAQ markup. Google reports 2 date warnings on the homepage video.</td></tr>
+<tr><th scope="row">Internal links</th><td><span class="chip pass">Pass</span></td><td>No broken internal link was found on the sitemap pages.</td></tr>
+<tr><th scope="row">Image descriptions</th><td><span class="chip pass">Pass</span></td><td>Every image tag on the pages read has an alt attribute.</td></tr>
+<tr><th scope="row">Readability on phones</th><td><span class="chip needs-work">Needs work</span></td><td>Lighthouse reports low text contrast on 2 of 4 tested pages (Prices and What Is Electrolysis).</td></tr>
+<tr><th scope="row">Homepage size</th><td><span class="chip needs-work">Needs work</span></td><td>The homepage transferred about 7,200 KiB in testing.</td></tr>
+<tr><th scope="row">Fresh content</th><td><span class="chip needs-work">Needs work</span></td><td>12 dated articles were found; the newest is from March 26, 2022.</td></tr>
+<tr><th scope="row">Comparison table</th><td><span class="chip pass">Pass</span></td><td>The laser and electrolysis comparison is marked up with table roles (role=&#34;table&#34;) and does not use a table tag.</td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="pages">Pages with the most room to grow</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:26%">Page</th><th scope="col" style="width:28%">Customer search</th><th scope="col" style="width:46%">What we found</th></tr></thead>
+<tbody>
+<tr><th scope="row">/what-is-electrolysis/</th><td>electrolysis</td><td>Shown 1,065 times with no clicks from December 4 to 26, at an average position of 53.9.</td></tr>
+<tr><th scope="row">/prices/</th><td>electrolysis cost</td><td>Shown 882 times with 1 click, at an average position of 22.9.</td></tr>
+<tr><th scope="row">/the-3-methods-used-in-electrolysis/</th><td>galvanic electrolysis</td><td>Shown 776 times with no clicks, at an average position of 29.5.</td></tr>
+<tr><th scope="row">/</th><td>electrolysis near me</td><td>The main heading is a slogan. The search itself was shown 147 times with 1 click, at an average position of 7.8.</td></tr>
+<tr><th scope="row">/thick-hair-and-pilonidal-cysts/couple-in-tight-jeans/</th><td>electrolysis for pilonidal cysts</td><td>An old image page that returns &#34;page not found&#34; and is still listed as indexed; it was shown 3 times from December 4 to 26.</td></tr>
+</tbody></table></div></div>
+<span class="note">Spring Websites page checks, Google Search Console and Lighthouse, December 27, 2026.</span>
+</div></div></section>
+
+<section class="sec" id="ai-visibility"><div class="body"><div class="stack">
+<div class="col"><span class="eyebrow">Section 5</span>
+<h2>AI visibility (AEO)</h2><p>Answer Engine Optimization measures whether AI assistants can read your site and recommend you when customers ask a question.</p></div>
+<div class="card meter">
+<div class="not-given"><strong>AEO score not given this month</strong><span class="small">AI answers could not be tested</span></div>
+<div class="bars"><div class="bar"><div><span>AI crawler access</span><strong>Not measured: no agreed scoring formula, and firewall blocking was not tested</strong></div></div>
+<div class="bar"><div><span>Structured data</span><strong>Not measured: no agreed scoring formula</strong></div></div>
+<div class="bar"><div><span>Answer-ready content</span><strong>Not measured: no agreed scoring formula</strong></div></div>
+<div class="bar"><div><span>Brand mentions and citations</span><strong>Not measured: no agreed scoring formula, and no AI answers were collected</strong></div></div>
+</div></div>
+<div class="g g2" style="gap:20px">
+<div class="col"><h3 id="crawlers">AI crawler access</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Crawler</th><th scope="col" style="width:38%">Access</th></tr></thead>
+<tbody>
+<tr><th scope="row">GPTBot (ChatGPT)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">OAI-SearchBot (ChatGPT search)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ChatGPT-User</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">ClaudeBot (Claude)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">PerplexityBot (Perplexity)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">Google-Extended (Gemini)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">CCBot (Common Crawl)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">Googlebot (Google Search)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">Bingbot (Bing)</th><td><span class="chip allowed">Allowed</span></td></tr>
+<tr><th scope="row">llms.txt file</th><td><span class="chip present">Present</span></td></tr>
+</tbody></table></div></div>
+<div class="col"><h3 id="checklist">Readiness checklist</h3>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:62%">Item</th><th scope="col" style="width:38%">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">Google Business Profile<br><span class="small" style="font-weight:400">Address, phone and hours match the website (Mon to Fri 9 to 6, Sun 9 to 2)</span></th><td><span class="chip pass">Pass</span></td></tr>
+<tr><th scope="row">Google reviews<br><span class="small" style="font-weight:400">110 reviews, 4.9 average; 3 posted from October to December</span></th><td><span class="chip pass">Pass</span></td></tr>
+<tr><th scope="row">Replies to Google reviews<br><span class="small" style="font-weight:400">No reply on the 6 newest reviews, July 24 to December 8, 2026</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">Yelp listing<br><span class="small" style="font-weight:400">Google&#39;s result shows 5.0 from 3 reviews, under Laser Hair Removal, with 10 am openings on Monday, Thursday, Friday and Sunday</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">Facebook<br><span class="small" style="font-weight:400">The page Google lists shows 850 N Main St Ext; the website links a different page</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">MapQuest hours (345 Main St listing)<br><span class="small" style="font-weight:400">Sun 10 to 2, Mon 10 to 6, Tue 9 to 6, Wed 12 to 6, Thu 10 to 6, Fri 10 to 2</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">MapQuest address (second listing)<br><span class="small" style="font-weight:400">Shows 850 North Main Street Ext</span></th><td><span class="chip needs-work">Needs work</span></td></tr>
+<tr><th scope="row">Birdeye<br><span class="small" style="font-weight:400">113 reviews, 4.9 average, hours match the website</span></th><td><span class="chip pass">Pass</span></td></tr>
+<tr><th scope="row">Instagram<br><span class="small" style="font-weight:400">Appears in search with the Main Street location</span></th><td><span class="chip pass">Pass</span></td></tr>
+</tbody></table></div></div>
+</div>
+<div class="col"><h3 id="assistants">What AI assistants said</h3>
+<span class="say">No AI answers were collected, because the services used to ask Gemini, Google AI Mode, AI Overviews and ChatGPT had no searches or credit left on December 27, 2026.</span>
+<div class="tw"><table class="t"><thead><tr><th scope="col" style="width:40%">Customer question</th><th scope="col" style="width:15%" class=c>Gemini</th><th scope="col" style="width:15%" class=c>AI Mode</th><th scope="col" style="width:15%" class=c>AI Overview</th><th scope="col" style="width:15%" class=c>ChatGPT</th></tr></thead>
+<tbody>
+<tr><th scope="row">Who does electrolysis hair removal in Wallingford, CT?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Where is the best electrolysis near New Haven, CT?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">How much does electrolysis cost in Connecticut?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Can electrolysis help with pilonidal cysts?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Where can transgender clients get electrolysis in Connecticut?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+<tr><th scope="row">Does electrolysis work on red hair?</th><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td><td class=c><span class="chip not-tested">Not tested</span></td></tr>
+</tbody></table></div>
+<span class="note">Cited: the answer linked to your site. Named: mentioned without a link. Absent: not mentioned. No answer: the assistant gave none. Not tested: the question could not be asked this month. AI Mode and AI Overview are Google Search.</span></div>
+</div></div></section>
+
+
+<footer class="foot">Prepared by Spring Innovation, Inc.</footer>
+</main>
+<script>
+// Marks the section being read in the navigation. The links work without it.
+(function () {
+  var links = [].slice.call(document.querySelectorAll(".toc a"));
+  var items = links.map(function (a) { return { a: a, el: document.getElementById(a.getAttribute("href").slice(1)) }; }).filter(function (x) { return x.el; });
+  function mark() {
+    var line = 100, now = items[0]; // just under where a link lands
+    items.forEach(function (x) {
+      var top = x.el.getBoundingClientRect().top;
+      // Two parts side by side: the one that was clicked, else the first.
+      if (top <= line && (top !== now.el.getBoundingClientRect().top || "#" + x.el.id === location.hash)) now = x;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      // The end of the page: its last parts cannot reach the top.
+      now = items.filter(function (x) { return "#" + x.el.id === location.hash && x.el.getBoundingClientRect().top > line; })[0] || items[items.length - 1];
+    }
+    var section = now.a.closest("ul.toc > li").querySelector("a");
+    links.forEach(function (a) {
+      a.classList.toggle("in", a === section);
+      if (a === now.a) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", mark, { passive: true });
+  window.addEventListener("resize", mark);
+  window.addEventListener("hashchange", mark);
+  mark();
+})();
+</script>
+</body></html>
